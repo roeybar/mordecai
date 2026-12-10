@@ -1,5 +1,9 @@
 # mordecai
 
+**Make your agent translate like a native speaker.**
+
+Translation goes wrong on words that share a spelling but not a meaning. Hebrew written without vowel points is full of them, and English has its own. A native speaker reads the whole sentence before choosing a meaning, and mordecai does the same: it finds the candidate readings of each word, picks one reading per word from the words around it, has the model that writes the translation use those senses, and checks that they made it into the output. An MCP server that brings this to your own agent, with your locked terms checked in its output, is coming.
+
 This public toolkit is a demo on an example frame set, not the full mordecai; for the full project, contact the author.
 
 ## Two sentences to try in your translator
