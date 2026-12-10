@@ -2,12 +2,12 @@
 # bundled browsers match. Self-contained: the suite drives the api over
 # the compose network (BASE_URL=http://web:8080), it is not part of the
 # served stack (profiles: [tools]).
-FROM mcr.microsoft.com/playwright:v1.48.0-jammy
+FROM mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579
 
 WORKDIR /e2e
 
-COPY package.json ./
-RUN npm install --no-audit --no-fund
+COPY package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
 
 COPY playwright.config.ts ./
 COPY tests/ ./tests/
