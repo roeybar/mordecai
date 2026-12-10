@@ -253,6 +253,8 @@ class FrameStore:
         self._path: dict[str, Path] = {}
         self._by_head: dict[str, set[str]] = defaultdict(set)
         self._by_surface: dict[tuple[str, str], set[str]] = defaultdict(set)
+        # key -> the (lang, form) pairs it is indexed under
+        self._forms_of: dict[str, set[tuple[str, str]]] = {}
         self.build_index()
 
     # index
@@ -261,6 +263,7 @@ class FrameStore:
         self._path.clear()
         self._by_head.clear()
         self._by_surface.clear()
+        self._forms_of.clear()
         n = 0
         if not self.root.is_dir():
             return {"docs": 0, "seconds": 0.0}
@@ -284,11 +287,18 @@ class FrameStore:
         key = doc["canonical_key"]
         self._path[key] = path
         self._by_head[doc["head"]["lemma"]].add(key)
+        forms = set()
         for lang, surf in doc.get("surface", {}).items():
-            forms = [text.bare(lang, surf.get("bare") or surf["text"])]
-            forms += [text.bare(lang, a) for a in surf.get("alt") or []]
-            for form in forms:
-                self._by_surface[(lang, form)].add(key)
+            forms.add((lang, text.bare(lang, surf.get("bare") or surf["text"])))
+            forms.update((lang, text.bare(lang, a)) for a in surf.get("alt") or [])
+        for form in forms:
+            self._by_surface[form].add(key)
+        for form in self._forms_of.get(key, set()) - forms:  # a re-index replaces, it does not add
+            keys = self._by_surface[form]
+            keys.discard(key)
+            if not keys:
+                del self._by_surface[form]
+        self._forms_of[key] = forms
 
     # io
     def _doc_path(self, key: str) -> Path:

@@ -75,6 +75,35 @@ def test_put_children_by_reference_and_merge(tmp_path):
     assert st.get(key(fr("cat")))["surface"]["en"]["status"] == "verified"
 
 
+def test_replaced_surface_leaves_the_index(tmp_path):
+    st = FrameStore(tmp_path)
+    k = st.put(fr("thing", surface={"en": {"text": "oldform", "alt": ["oldalt"], "status": "auto"},
+                                    "he": {"text": "שלום", "status": "auto"}}))
+    other = st.put(fr("other", surface={"en": {"text": "oldform", "status": "auto"}}))
+    assert st.lookup_by_surface("en", "oldform") == sorted([k, other])
+    assert st.lookup_by_surface("en", "oldalt") == [k]
+    new = {"en": {"text": "newform", "alt": ["newalt"], "status": "verified"}}
+    assert st.put(fr("thing", surface=new)) == k
+    for s in (st, FrameStore(tmp_path), FrameStore(tmp_path, readonly=True)):
+        assert s.lookup_by_surface("en", "oldform") == [other]
+        assert s.lookup_by_surface("en", "oldalt") == []
+        assert s.lookup_by_surface("en", "newform") == [k]
+        assert s.lookup_by_surface("en", "newalt") == [k]
+        assert s.lookup_by_surface("he", "שלום") == [k]
+    assert st.stats() == FrameStore(tmp_path).stats()
+    st.build_index()
+    assert st.lookup_by_surface("en", "oldform") == [other]
+
+
+def test_kept_surface_stays_in_the_index(tmp_path):
+    st = FrameStore(tmp_path)
+    k = st.put(fr("thing", surface={"en": {"text": "kept", "alt": ["keptalt"], "status": "verified"}}))
+    st.put(fr("thing", surface={"en": {"text": "refused", "status": "auto"}}))
+    for s in (st, FrameStore(tmp_path)):
+        assert s.lookup_by_surface("en", "kept") == s.lookup_by_surface("en", "keptalt") == [k]
+        assert s.lookup_by_surface("en", "refused") == []
+
+
 def test_bare_derivation():
     def bare(lang, txt):
         return canonicalize(fr(surface={lang: txt})).doc["surface"][lang]["bare"]

@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 import httpx
 import pytest
 from fastapi.testclient import TestClient
-from mordecai import gate, providers, text
+from mordecai import frames, gate, providers, text
 from mordecai import sense_solver as ss
 from mordecai.main import app
 from mordecai.routes import translate as tr
@@ -40,6 +40,30 @@ def test_concurrent_translate(demo):
     with ThreadPoolExecutor(8) as ex:
         outs = list(ex.map(lambda _: run(demo), range(200)))
     assert set(outs) == {SEED_EXPECTED}
+
+
+def test_surface_index_matches_a_fresh_build_after_200_puts(tmp_path):
+    rng = random.Random(7)
+    statuses = ["source", "auto", "verified", "locked"]
+    st = frames.FrameStore(tmp_path)
+
+    def entry(lang):
+        return {"text": f"{lang}form{rng.randrange(5)}", "alt": [f"{lang}alt{rng.randrange(5)}"],
+                "status": rng.choice(statuses)}
+
+    replaced = 0
+    for _ in range(200):
+        frame = {"kind": "entity", "head": {"lemma": f"stress{rng.randrange(12)}", "pos": "noun"},
+                 "surface": {lang: entry(lang) for lang in ("en", "he")}}
+        key = frames.canonicalize(frame).key
+        before = st.get(key)
+        st.put(frame, fsync=False)
+        if before is not None and before["surface"] != st.get(key)["surface"]:
+            replaced += 1
+    assert replaced > 0
+    assert all(st._by_surface.values())
+    for fresh in (frames.FrameStore(tmp_path), frames.FrameStore(tmp_path, readonly=True)):
+        assert dict(st._by_surface) == dict(fresh._by_surface)
 
 
 @pytest.fixture
