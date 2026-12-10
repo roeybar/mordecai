@@ -1,0 +1,4 @@
+go test fuzz v1
+string("xab ab ab")
+string("ab ab")
+string("en")

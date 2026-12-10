@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "bytes",
+  "in": {
+    "setup": [
+      {
+        "path": "text",
+        "data": "bytes\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "path": "text"
+  },
+  "want": {
+    "value": "bytes\n",
+    "files": {
+      "text": "bytes\n"
+    },
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

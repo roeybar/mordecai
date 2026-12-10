@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "same-direction",
+  "in": {
+    "request": {
+      "Auto": false,
+      "Dir": {
+        "From": "en",
+        "To": "en"
+      }
+    },
+    "langs": [
+      "en",
+      "he"
+    ],
+    "text": ""
+  },
+  "want": {
+    "From": "",
+    "To": ""
+  },
+  "err": "sentinel:lockmatch.ErrSameLanguage"
+}

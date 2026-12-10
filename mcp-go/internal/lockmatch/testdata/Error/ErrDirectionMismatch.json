@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "ErrDirectionMismatch",
+  "in": "lockmatch: direction does not match the language pair",
+  "want": "lockmatch: direction does not match the language pair",
+  "err": null
+}

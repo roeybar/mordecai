@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "no-op",
+  "in": {},
+  "want": {
+    "status": 0,
+    "body_length": 0,
+    "overflow": false
+  },
+  "err": null
+}

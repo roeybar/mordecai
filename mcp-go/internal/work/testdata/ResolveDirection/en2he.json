@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"en2he","in":{"requested":"en2he","languages":["en","he"],"text":"\u05d6\u05e7\u05d6\u05e7"},"want":{"From":"en","To":"he"},"err":null}

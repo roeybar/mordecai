@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"number-exponent","in":{"type":"number","value":"1e3"},"want":{"text":"","nil":true},"err":"sentinel:pyjson.ErrUnsupported"}

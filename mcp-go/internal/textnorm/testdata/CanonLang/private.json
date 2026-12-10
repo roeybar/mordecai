@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "private",
+  "in": "x-private",
+  "want": "",
+  "err": "sentinel:textnorm.ErrLangCode"
+}

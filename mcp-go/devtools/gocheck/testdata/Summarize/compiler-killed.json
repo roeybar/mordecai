@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"compiler-killed","in":{"memory":1152,"op":"build","stderr":"signal: killed","artifacts":"/check/runs/example","exit":1},"want":{"text":"check build race=0 result=OOM mem=1152m mem_peak=na\npackages run pass fail skip cached\n0 0 0 0 0 0\nsignal: killed\nartifacts: /check/runs/example/\n","result":"OOM","code":6},"err":null}

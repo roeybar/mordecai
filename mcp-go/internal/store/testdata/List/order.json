@@ -1,0 +1,83 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "order",
+  "in": {
+    "setup": [
+      {
+        "path": "wordsets/ws_11111111111111111111111111111111.json",
+        "data": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_11111111111111111111111111111111\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999980,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n"
+      },
+      {
+        "path": "wordsets/ws_33333333333333333333333333333333.json",
+        "data": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_33333333333333333333333333333333\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999990,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n"
+      },
+      {
+        "path": "wordsets/ws_22222222222222222222222222222222.json",
+        "data": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_22222222222222222222222222222222\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999990,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": [
+      {
+        "ID": "ws_22222222222222222222222222222222",
+        "JobID": "J0",
+        "Languages": [
+          "en",
+          "he"
+        ],
+        "CreatedAt": 1789999990,
+        "ExpiresAt": 1790000500,
+        "Pairs": [
+          {
+            "A": "Lumen",
+            "B": "\u05d6\u05e7\u05d6\u05e7"
+          }
+        ]
+      },
+      {
+        "ID": "ws_33333333333333333333333333333333",
+        "JobID": "J0",
+        "Languages": [
+          "en",
+          "he"
+        ],
+        "CreatedAt": 1789999990,
+        "ExpiresAt": 1790000500,
+        "Pairs": [
+          {
+            "A": "Lumen",
+            "B": "\u05d6\u05e7\u05d6\u05e7"
+          }
+        ]
+      },
+      {
+        "ID": "ws_11111111111111111111111111111111",
+        "JobID": "J0",
+        "Languages": [
+          "en",
+          "he"
+        ],
+        "CreatedAt": 1789999980,
+        "ExpiresAt": 1790000500,
+        "Pairs": [
+          {
+            "A": "Lumen",
+            "B": "\u05d6\u05e7\u05d6\u05e7"
+          }
+        ]
+      }
+    ],
+    "files": {
+      "wordsets/ws_11111111111111111111111111111111.json": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_11111111111111111111111111111111\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999980,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n",
+      "wordsets/ws_33333333333333333333333333333333.json": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_33333333333333333333333333333333\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999990,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n",
+      "wordsets/ws_22222222222222222222222222222222.json": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_22222222222222222222222222222222\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999990,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n"
+    },
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "backward-class-zero",
+  "in": "a\u0dcf\u0300",
+  "want": "a\u0dcf\u0300",
+  "err": null
+}

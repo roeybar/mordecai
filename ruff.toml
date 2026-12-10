@@ -1,6 +1,7 @@
 line-length = 110
 target-version = "py312"
-extend-exclude = ["e2e"]
+# Keep mcp-go/vectors/gen/generate.py byte for byte: its sha256 is recorded in the vector manifest.
+extend-exclude = ["e2e", "mcp-go/vectors/gen/generate.py"]
 
 [lint]
 select = ["E", "F", "W", "I"]

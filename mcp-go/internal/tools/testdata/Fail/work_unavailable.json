@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "work_unavailable",
+  "in": {
+    "code": "WORK_UNAVAILABLE"
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "WORK_UNAVAILABLE",
+        "status": 503
+      }
+    }
+  },
+  "err": null
+}

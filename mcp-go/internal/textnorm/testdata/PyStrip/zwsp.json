@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "zwsp",
+  "in": "\u200b a",
+  "want": "\u200b a",
+  "err": null
+}

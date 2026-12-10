@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "call",
+  "in": {
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}"
+  },
+  "want": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"ok\":true}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true
+      }
+    }
+  },
+  "err": null
+}

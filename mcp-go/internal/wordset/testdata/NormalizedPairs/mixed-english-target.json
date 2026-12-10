@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"mixed-english-target","in":{"languages":["ru","en"],"entries":[{"A":"\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431","B":"Lumen"},{"A":"\u041b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431","B":"LUMEN"}]},"want":null,"err":"sentinel:wordset.ErrDuplicateEnglish"}

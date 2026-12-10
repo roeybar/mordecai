@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "language",
+  "in": "textnorm: invalid language code",
+  "want": "textnorm: invalid language code",
+  "err": null
+}

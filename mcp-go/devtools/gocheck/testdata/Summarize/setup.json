@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"setup","in":{"op":"lint","memory":1152,"artifacts":"/check/runs/example","exit":2},"want":{"text":"check lint race=0 result=SETUP mem=1152m mem_peak=na\npackages run pass fail skip cached\n0 0 0 0 0 0\nartifacts: /check/runs/example/\n","result":"SETUP","code":2},"err":null}

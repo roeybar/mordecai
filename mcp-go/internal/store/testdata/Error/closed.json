@@ -1,0 +1,18 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "closed",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0,
+    "text": "store: closed"
+  },
+  "want": {
+    "value": "store: closed",
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

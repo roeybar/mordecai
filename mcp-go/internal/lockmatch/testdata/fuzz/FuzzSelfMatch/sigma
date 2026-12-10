@@ -1,0 +1,2 @@
+go test fuzz v1
+string("\u039b\u039f\u03a3")

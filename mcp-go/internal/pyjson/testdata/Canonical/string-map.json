@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"string-map","in":{"type":"string-map","value":{"z":"Zorvak","a":"Lumen"}},"want":{"text":"{\"a\":\"Lumen\",\"z\":\"Zorvak\"}","nil":false},"err":null}

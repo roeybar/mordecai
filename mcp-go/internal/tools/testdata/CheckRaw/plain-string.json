@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "plain-string",
+  "in": {
+    "raw": "\"Lumen\""
+  },
+  "want": null,
+  "err": null
+}

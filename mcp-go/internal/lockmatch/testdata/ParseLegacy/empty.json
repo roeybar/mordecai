@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty",
+  "in": "",
+  "want": {
+    "Auto": false,
+    "Dir": {
+      "From": "",
+      "To": ""
+    }
+  },
+  "err": "sentinel:lockmatch.ErrDirectionName"
+}

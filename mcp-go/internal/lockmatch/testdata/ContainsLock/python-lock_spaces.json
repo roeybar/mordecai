@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-lock_spaces",
+  "in": {
+    "text": "a b",
+    "term": " a b ",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

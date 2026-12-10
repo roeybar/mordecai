@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "truncated-value",
+  "in": {
+    "body": "{\"id\":"
+  },
+  "want": {
+    "output": "",
+    "remaining": ""
+  },
+  "err": "type:*json.SyntaxError"
+}

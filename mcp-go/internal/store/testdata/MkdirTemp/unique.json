@@ -1,0 +1,18 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "unique",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": true,
+    "files": {},
+    "dirs": [
+      "scratch-<unique>",
+      "wordsets"
+    ]
+  },
+  "err": null
+}

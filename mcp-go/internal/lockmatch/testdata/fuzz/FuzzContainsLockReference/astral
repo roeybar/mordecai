@@ -1,0 +1,4 @@
+go test fuzz v1
+string("Lock\U0001f600")
+string("Lock")
+string("en")

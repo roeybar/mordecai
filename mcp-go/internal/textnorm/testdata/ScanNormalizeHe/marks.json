@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "marks",
+  "in": "\u05d0\u05b0",
+  "want": "\u05d0",
+  "err": null
+}

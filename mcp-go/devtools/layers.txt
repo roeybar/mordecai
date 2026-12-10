@@ -1,0 +1,25 @@
+core      internal/textnorm   K2
+core      internal/lockmatch  K2
+kit       vectors             V
+core      internal/pyjson     C2
+core      internal/wordset    C2
+pureshell internal/rules      C3
+core      internal/work       C3
+pureshell internal/scan       F
+shell     internal/store      S
+shell     internal/tools      T1
+shell     internal/serve      T2
+shell     cmd/mordecai-mcp    T2
+devtool   devtools/gocheck    K1
+devtool   devtools/deps       K1 tags=tools
+devtool   devtools/e2e        T2
+seam      internal/textnorm   vectors
+seam      internal/lockmatch  vectors
+seam      internal/pyjson     vectors
+seam      internal/wordset    vectors
+seam      internal/rules      vectors
+seam      internal/scan       vectors
+seam      internal/tools      vectors
+seam      internal/tools      internal/store
+seam      internal/tools      internal/scan
+seam internal/work internal/pyjson

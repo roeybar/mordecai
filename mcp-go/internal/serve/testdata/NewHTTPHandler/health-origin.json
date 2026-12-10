@@ -1,0 +1,29 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "health-origin",
+  "in": {
+    "method": "GET",
+    "path": "/health",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Origin": [
+        "http://PRIVATE-7f3a"
+      ]
+    }
+  },
+  "want": {
+    "status": 403,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "ORIGIN_DENIED",
+        "status": 403
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

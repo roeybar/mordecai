@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"auto-reversed-english","in":{"requested":"auto","languages":["he","en"],"text":"Lumen"},"want":{"From":"en","To":"he"},"err":null}

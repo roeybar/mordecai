@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"nested-sorted","in":{"type":"json","value":{"z":[1,"Lumen"],"a":{"a":null,"B":false}}},"want":{"text":"{\"a\":{\"B\":false,\"a\":null},\"z\":[1,\"Lumen\"]}","nil":false},"err":null}

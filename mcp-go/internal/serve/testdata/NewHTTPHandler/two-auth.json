@@ -1,0 +1,31 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "two-auth",
+  "in": {
+    "method": "POST",
+    "path": "/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Authorization": [
+        "Bearer 0123456789abcdef0123456789abcdef",
+        "Bearer 0123456789abcdef0123456789abcdef"
+      ]
+    }
+  },
+  "want": {
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/json",
+      "WWW-Authenticate": "Bearer"
+    },
+    "body": {
+      "error": {
+        "code": "AUTH_REQUIRED",
+        "status": 401
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

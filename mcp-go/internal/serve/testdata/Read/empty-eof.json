@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty-eof",
+  "in": {
+    "body": ""
+  },
+  "want": {
+    "output": "",
+    "remaining": ""
+  },
+  "err": null
+}

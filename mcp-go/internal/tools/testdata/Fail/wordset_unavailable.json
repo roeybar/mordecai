@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "wordset_unavailable",
+  "in": {
+    "code": "WORDSET_UNAVAILABLE"
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "WORDSET_UNAVAILABLE",
+        "status": 404
+      }
+    }
+  },
+  "err": null
+}

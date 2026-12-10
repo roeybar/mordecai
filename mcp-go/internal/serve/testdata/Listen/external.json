@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "external",
+  "in": {
+    "address": "192.0.2.1:0"
+  },
+  "want": null,
+  "err": "sentinel:serve.ErrNotLoopback"
+}

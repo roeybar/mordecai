@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-punctuation",
+  "in": {
+    "text": "(Lumenprobe).",
+    "term": "Lumenprobe",
+    "lang": "en"
+  },
+  "want": true,
+  "err": null
+}

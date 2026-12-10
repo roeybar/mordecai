@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"unicode-word-boundaries","in":{"lists":[{"Lang":"en","Category":"synthetic","Terms":["zorvak","blint quor","x.y"]}],"texts":["\u03b6\u03bf\u03c1\u03b2\u03ac\u03bazorvak","zorvak\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431","zorvak\u0301"]},"want":[false,false,true],"err":null}

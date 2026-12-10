@@ -1,0 +1,22 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "over-cap",
+  "in": {
+    "name": "make-wordset",
+    "raw": "{\"job_id\":\" J1 \",\"entries\":[{\"en\":\" Lumen \",\"he\":\" \\u05d6\\u05e7\\u05d6\\u05e7 \"}]}",
+    "setup": [],
+    "lists": [],
+    "fixture": "padded-arguments",
+    "bytes": 131073
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "BODY_TOO_LARGE",
+        "status": 413
+      }
+    }
+  },
+  "err": null
+}

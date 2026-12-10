@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "uppercase",
+  "in": {
+    "setup": [
+      {
+        "path": "mordecai-mcp.owner/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.json",
+        "data": "{\"pid\":9001,\"token\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"}\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": false,
+    "files": {
+      "mordecai-mcp.owner/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.json": "{\"pid\":9001,\"token\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"}\n"
+    },
+    "dirs": [
+      "mordecai-mcp.owner",
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:store.ErrFolderBusy"
+}

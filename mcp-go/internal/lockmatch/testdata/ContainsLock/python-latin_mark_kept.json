@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-latin_mark_kept",
+  "in": {
+    "text": "a",
+    "term": "a\u0305",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

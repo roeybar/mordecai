@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "zero-read",
+  "in": {
+    "body": "{\"id\":1}\n",
+    "mode": "zero-read"
+  },
+  "want": {
+    "n": 0,
+    "pending": ""
+  },
+  "err": null
+}

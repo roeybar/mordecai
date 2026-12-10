@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto",
+  "in": "auto",
+  "want": {
+    "Auto": true,
+    "Dir": {
+      "From": "",
+      "To": ""
+    }
+  },
+  "err": null
+}

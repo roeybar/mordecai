@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "missing-value",
+  "in": {
+    "args": [
+      "--transport"
+    ]
+  },
+  "want": null,
+  "err": "type:*serve.UsageError"
+}

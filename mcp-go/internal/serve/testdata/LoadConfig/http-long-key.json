@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "http-long-key",
+  "in": {
+    "args": [
+      "--transport",
+      "http"
+    ],
+    "key": "long"
+  },
+  "want": {
+    "transport": "http",
+    "data_dir": "",
+    "listen": "127.0.0.1:8410",
+    "content_filter": true,
+    "show_version": false,
+    "help": false,
+    "key_matches": true,
+    "key_length": 64,
+    "env_reads": [
+      "MORDECAI_HTTP_KEY"
+    ]
+  },
+  "err": null
+}

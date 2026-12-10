@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "long-subtag",
+  "in": "en-abcdefghi",
+  "want": "",
+  "err": "sentinel:textnorm.ErrLangCode"
+}

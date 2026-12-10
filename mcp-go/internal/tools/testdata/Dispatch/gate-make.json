@@ -1,0 +1,28 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "gate-make",
+  "in": {
+    "name": "make-wordset",
+    "raw": "{\"job_id\":\"zorvak\",\"entries\":[{\"en\":\"Lumen\",\"he\":\"\\u05d6\\u05e7\\u05d6\\u05e7\"}]}",
+    "setup": [],
+    "lists": [
+      {
+        "Lang": "en",
+        "Category": "synthetic",
+        "Lines": [
+          "zorvak"
+        ]
+      }
+    ]
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "CONTENT_REJECTED",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

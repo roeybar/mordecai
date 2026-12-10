@@ -1,0 +1,18 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "missing",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0,
+    "path": "missing"
+  },
+  "want": {
+    "value": null,
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:os.ErrNotExist"
+}

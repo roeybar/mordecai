@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "created",
+  "in": {
+    "sdk_status": 201
+  },
+  "want": 201,
+  "err": null
+}

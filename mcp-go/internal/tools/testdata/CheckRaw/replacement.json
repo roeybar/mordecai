@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "replacement",
+  "in": {
+    "raw": "{\"x\":\"\\ufffd\"}"
+  },
+  "want": null,
+  "err": null
+}

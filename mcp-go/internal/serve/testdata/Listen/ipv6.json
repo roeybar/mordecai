@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "ipv6",
+  "in": {
+    "address": "[::1]:0",
+    "allow_bind_error": true
+  },
+  "want": {
+    "admitted": true,
+    "host": "::1"
+  },
+  "err": null
+}

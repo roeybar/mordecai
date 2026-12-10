@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "cancelled",
+  "in": {
+    "name": "list-wordsets",
+    "raw": "{}",
+    "context": "cancelled"
+  },
+  "want": null,
+  "err": "sentinel:context.Canceled"
+}

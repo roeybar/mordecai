@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-empty_output",
+  "in": {
+    "text": "",
+    "term": "Lock",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

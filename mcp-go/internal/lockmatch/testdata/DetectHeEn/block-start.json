@@ -1,0 +1,10 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "block-start",
+  "in": "\u0590",
+  "want": {
+    "From": "he",
+    "To": "en"
+  },
+  "err": null
+}

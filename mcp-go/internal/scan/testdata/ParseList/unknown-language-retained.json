@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"unknown-language-retained","in":{"name":"el.synthetic.txt","data":"zorvak\n"},"want":{"list":{"Lang":"el","Category":"synthetic","Terms":["zorvak"]},"ok":true},"err":null}

@@ -1,0 +1,35 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "rpc-error",
+  "in": {
+    "method": "POST",
+    "path": "/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Authorization": [
+        "Bearer 0123456789abcdef0123456789abcdef"
+      ]
+    },
+    "sdk_status": 200,
+    "sdk_body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32602,\"message\":\"PRIVATE-7f3a\",\"data\":\"PRIVATE-7f3a\"}}",
+    "mode": ""
+  },
+  "want": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Lumen": "Lumen"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "error": {
+        "code": -32602,
+        "message": "PROTOCOL_ERROR"
+      }
+    },
+    "calls": 1
+  },
+  "err": null
+}

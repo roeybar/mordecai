@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "eof-value",
+  "in": {
+    "body": "{\"id\":1}"
+  },
+  "want": {
+    "output": "{\"id\":1}",
+    "remaining": ""
+  },
+  "err": null
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "ErrSameLanguage",
+  "in": "lockmatch: source and target language are the same",
+  "want": "lockmatch: source and target language are the same",
+  "err": null
+}

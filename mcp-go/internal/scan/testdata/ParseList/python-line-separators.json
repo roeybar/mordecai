@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"python-line-separators","in":{"name":"en.synthetic.txt","data":"zorvak\u000bblint quor\u2028x.y\n"},"want":{"list":{"Lang":"en","Category":"synthetic","Terms":["zorvak","blint quor","x.y"]},"ok":true},"err":null}

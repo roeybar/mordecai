@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"transient-owner-rename","in":{"setup":[],"alive":[],"seed":0,"fault":"open-rename-permission-twice"},"want":{"value":true,"files":{"mordecai-mcp.owner/ac72368a586a18c19088393573ce0307.json":"{\"pid\":1,\"token\":\"ac72368a586a18c19088393573ce0307\"}\n"},"dirs":["mordecai-mcp.owner","wordsets"],"sleeps_ms":[25,50]},"err":null}

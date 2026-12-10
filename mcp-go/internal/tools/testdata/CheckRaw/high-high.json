@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "high-high",
+  "in": {
+    "raw": "{\"x\":\"\\ud800\\ud800\"}"
+  },
+  "want": null,
+  "err": "sentinel:tools.errInvalid"
+}

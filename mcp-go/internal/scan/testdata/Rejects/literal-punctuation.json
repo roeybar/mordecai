@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"literal-punctuation","in":{"lists":[{"Lang":"en","Category":"synthetic","Terms":["zorvak","blint quor","x.y"]}],"texts":["x.y","xay"]},"want":[true,false],"err":null}

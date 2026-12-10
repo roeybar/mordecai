@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "dotted-i",
+  "in": "\u0130x",
+  "want": "i\u0307x",
+  "err": null
+}

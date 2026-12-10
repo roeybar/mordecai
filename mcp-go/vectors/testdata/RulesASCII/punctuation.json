@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "punctuation",
+  "in": "Lumen\u2192Zorvak \u2014 Blint\u2014quor; -> - \u05d6\u05e7\u05d6\u05e7",
+  "want": "Lumen->Zorvak - Blint - quor; -> - \u05d6\u05e7\u05d6\u05e7",
+  "err": null
+}

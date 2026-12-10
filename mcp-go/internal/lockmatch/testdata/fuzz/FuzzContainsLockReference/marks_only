@@ -1,0 +1,4 @@
+go test fuzz v1
+string("\u05d0\u05b0")
+string("\u05d0")
+string("he")

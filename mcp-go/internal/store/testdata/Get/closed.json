@@ -1,0 +1,29 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "closed",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0,
+    "id": "ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "closed": true
+  },
+  "want": {
+    "value": {
+      "ID": "",
+      "JobID": "",
+      "Languages": [
+        "",
+        ""
+      ],
+      "CreatedAt": 0,
+      "ExpiresAt": 0,
+      "Pairs": null
+    },
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:store.ErrClosed"
+}

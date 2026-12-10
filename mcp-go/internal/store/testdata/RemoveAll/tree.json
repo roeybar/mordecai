@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "tree",
+  "in": {
+    "setup": [
+      {
+        "path": "old/child",
+        "data": "data"
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "path": "old"
+  },
+  "want": {
+    "value": null,
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

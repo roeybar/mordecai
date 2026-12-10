@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "long-marks",
+  "in": {
+    "text": "\u05e9\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05c1\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc\u05bc \u05d0\u05d1",
+    "term": "\u05e9 \u05d0\u05d1",
+    "lang": "he"
+  },
+  "want": true,
+  "err": null
+}

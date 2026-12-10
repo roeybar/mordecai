@@ -1,0 +1,45 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "list",
+  "in": {
+    "name": "list-wordsets",
+    "raw": "{}",
+    "setup": [
+      {
+        "JobID": "J1",
+        "Languages": [
+          "en",
+          "he"
+        ],
+        "Entries": [
+          {
+            "A": "Lumen",
+            "B": "\u05d6\u05e7\u05d6\u05e7"
+          }
+        ],
+        "ExpiresIn": 600
+      }
+    ],
+    "lists": []
+  },
+  "want": {
+    "is_error": false,
+    "body": {
+      "wordsets": [
+        {
+          "wordset_id": "$ID0",
+          "job_id": "J1",
+          "languages": [
+            "en",
+            "he"
+          ],
+          "entry_count": 1,
+          "created_at": 1790000000,
+          "expires_at": 1790000600
+        }
+      ],
+      "truncated": false
+    }
+  },
+  "err": null
+}

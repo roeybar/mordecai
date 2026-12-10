@@ -1,0 +1,22 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "wrong-request",
+  "in": {
+    "method": "tools/call",
+    "request": "other",
+    "name": ""
+  },
+  "want": {
+    "called": false,
+    "result": {
+      "is_error": true,
+      "body": {
+        "error": {
+          "code": "TOOL_FAILED",
+          "status": 500
+        }
+      }
+    }
+  },
+  "err": null
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "nil-store",
+  "in": {
+    "nil_store": true
+  },
+  "want": null,
+  "err": "sentinel:tools.errDependencies"
+}

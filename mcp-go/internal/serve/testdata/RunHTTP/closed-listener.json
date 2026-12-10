@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "closed-listener",
+  "in": {
+    "mode": "closed"
+  },
+  "want": null,
+  "err": "sentinel:net.ErrClosed"
+}

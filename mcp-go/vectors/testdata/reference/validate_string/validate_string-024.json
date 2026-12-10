@@ -1,0 +1,1 @@
+{"args":{"allow_empty":false,"limit":2000,"value":"a\tb"},"expected":{"raises":"control character"},"generator_sha256":"bfc722edf1c5f49f77266a0dcf225d3022fec4777195ff9a2ef31ec49af373df","id":"validate_string-024","kind":"validate_string","python":"3.12.13","schema":"mordecai-vector/1","source_commit":"0dc557d7bbf70075d91682c4ef3c5b1d118d0d32","unidata":"15.0.0"}

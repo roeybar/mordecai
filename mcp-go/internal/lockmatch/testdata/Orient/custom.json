@@ -1,0 +1,33 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "custom",
+  "in": {
+    "langs": [
+      "fr",
+      "de"
+    ],
+    "pairs": [
+      {
+        "A": "Lumiere",
+        "B": "Licht"
+      }
+    ],
+    "direction": {
+      "From": "de",
+      "To": "fr"
+    }
+  },
+  "want": [
+    {
+      "Source": {
+        "Lang": "de",
+        "Term": "Licht"
+      },
+      "Target": {
+        "Lang": "fr",
+        "Term": "Lumiere"
+      }
+    }
+  ],
+  "err": null
+}

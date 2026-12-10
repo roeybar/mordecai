@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "transport",
+  "in": {
+    "args": [
+      "--transport",
+      "PRIVATE-7f3a"
+    ]
+  },
+  "want": null,
+  "err": "type:*serve.UsageError"
+}

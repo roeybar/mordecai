@@ -1,0 +1,33 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "stops-sdk-malformed",
+  "in": {
+    "method": "POST",
+    "path": "/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"text\":PRIVATE-7f3a}",
+    "headers": {
+      "Authorization": [
+        "Bearer 0123456789abcdef0123456789abcdef"
+      ]
+    },
+    "sdk_status": 200,
+    "sdk_body": "{\"ok\":true}"
+  },
+  "want": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "id": null,
+      "error": {
+        "code": -32700,
+        "message": "PROTOCOL_ERROR"
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

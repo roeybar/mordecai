@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "not-json",
+  "in": {
+    "setup": [
+      {
+        "path": "mordecai-mcp.owner/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json",
+        "data": "{"
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": false,
+    "files": {
+      "mordecai-mcp.owner/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json": "{"
+    },
+    "dirs": [
+      "mordecai-mcp.owner",
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:store.ErrFolderBusy"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "missing-job",
+  "in": {
+    "name": "make-wordset",
+    "raw": "{\"job_id\":null,\"entries\":[{\"en\":\" Lumen \",\"he\":\" \\u05d6\\u05e7\\u05d6\\u05e7 \"}]}",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "INVALID_ARGUMENTS",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

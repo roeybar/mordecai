@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "bounded",
+  "in": {
+    "fixture": "over-capture-cap"
+  },
+  "want": {
+    "n": 2097153,
+    "buffered": 0,
+    "overflow": true
+  },
+  "err": null
+}

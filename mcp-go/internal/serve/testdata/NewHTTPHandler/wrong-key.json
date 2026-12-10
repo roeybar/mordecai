@@ -1,0 +1,30 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "wrong-key",
+  "in": {
+    "method": "POST",
+    "path": "/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Authorization": [
+        "Bearer PRIVATE-7f3a"
+      ]
+    }
+  },
+  "want": {
+    "status": 401,
+    "headers": {
+      "Content-Type": "application/json",
+      "WWW-Authenticate": "Bearer"
+    },
+    "body": {
+      "error": {
+        "code": "AUTH_REQUIRED",
+        "status": 401
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

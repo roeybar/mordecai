@@ -1,0 +1,30 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "pass",
+  "in": {
+    "method": "POST",
+    "path": "/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Authorization": [
+        "Bearer 0123456789abcdef0123456789abcdef"
+      ]
+    },
+    "sdk_status": 200,
+    "sdk_body": " {\"ok\":true} ",
+    "mode": "replay"
+  },
+  "want": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Lumen": "Lumen"
+    },
+    "body": {
+      "ok": true
+    },
+    "calls": 1
+  },
+  "err": null
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto-generic",
+  "in": {
+    "request": {
+      "Auto": true,
+      "Dir": {
+        "From": "",
+        "To": ""
+      }
+    },
+    "langs": [
+      "fr",
+      "en"
+    ],
+    "text": "Light"
+  },
+  "want": {
+    "From": "",
+    "To": ""
+  },
+  "err": "sentinel:lockmatch.ErrDirectionRequired"
+}

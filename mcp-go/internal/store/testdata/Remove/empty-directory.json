@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty-directory",
+  "in": {
+    "setup": [
+      {
+        "path": "empty",
+        "dir": true
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "path": "empty"
+  },
+  "want": {
+    "value": null,
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

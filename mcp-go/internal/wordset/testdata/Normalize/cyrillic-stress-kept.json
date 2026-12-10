@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"cyrillic-stress-kept","in":" \u043b\u044e\u0301\u043c\u0435\u043d\u043f\u0440\u043e\u0431 ","want":"\u043b\u044e\u0301\u043c\u0435\u043d\u043f\u0440\u043e\u0431","err":null}

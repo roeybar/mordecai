@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"el2ru","in":{"requested":"el2ru","languages":["el","ru"],"text":"\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba"},"want":{"From":"el","To":"ru"},"err":null}

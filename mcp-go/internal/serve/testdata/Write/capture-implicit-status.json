@@ -1,0 +1,15 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "capture-implicit-status",
+  "in": {
+    "target": "capture",
+    "body": "{\"ok\":true}"
+  },
+  "want": {
+    "n": 11,
+    "status": 200,
+    "body": "{\"ok\":true}",
+    "overflow": false
+  },
+  "err": null
+}

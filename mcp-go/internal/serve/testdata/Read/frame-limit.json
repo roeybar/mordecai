@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "frame-limit",
+  "in": {
+    "fixture": "frame-limit",
+    "length": 4096
+  },
+  "want": {
+    "bytes": 1048576,
+    "sha256": "31233430a4f22b07aaede0223aae86562cb0f29b15281eb72b2a9a45c805d04c"
+  },
+  "err": null
+}

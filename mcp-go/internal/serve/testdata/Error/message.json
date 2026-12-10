@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "message",
+  "in": {
+    "message": "unexpected argument"
+  },
+  "want": "unexpected argument",
+  "err": null
+}

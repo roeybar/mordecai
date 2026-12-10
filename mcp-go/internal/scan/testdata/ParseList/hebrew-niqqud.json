@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"hebrew-niqqud","in":{"name":"he.synthetic.txt","data":" \u05d6\u05b0\u05e7\u05d6\u05e7 \n\u05d1\u05e7\u05d6\u05d1\n"},"want":{"list":{"Lang":"he","Category":"synthetic","Terms":["\u05d6\u05e7\u05d6\u05e7","\u05d1\u05e7\u05d6\u05d1"]},"ok":true},"err":null}

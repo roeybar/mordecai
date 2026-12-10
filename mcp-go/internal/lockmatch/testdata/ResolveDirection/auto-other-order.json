@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto-other-order",
+  "in": {
+    "request": {
+      "Auto": true,
+      "Dir": {
+        "From": "",
+        "To": ""
+      }
+    },
+    "langs": [
+      "he",
+      "en"
+    ],
+    "text": "Light"
+  },
+  "want": {
+    "From": "en",
+    "To": "he"
+  },
+  "err": null
+}

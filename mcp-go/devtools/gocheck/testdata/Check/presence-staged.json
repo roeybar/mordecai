@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"presence-staged","in":{"rule":"presence","landed":"K1","files":{"devtools/layers.txt":"core internal/pure K1\nshell internal/io K2\n","internal/pure/pure.go":"package pure\n"},"large":{}},"want":[],"err":null}

@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "overlong",
+  "in": {
+    "raw_b64": "wK8="
+  },
+  "want": null,
+  "err": "sentinel:tools.errInvalid"
+}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"ErrExpiryRange","in":"invalid expiry range","want":"invalid expiry range","err":null}

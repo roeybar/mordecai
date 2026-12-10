@@ -1,0 +1,20 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "off-make",
+  "in": {
+    "name": "make-wordset",
+    "raw": "{\"job_id\":\"zorvak\",\"entries\":[{\"en\":\"Lumen\",\"he\":\"\\u05d6\\u05e7\\u05d6\\u05e7\"}]}",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": false,
+    "body": {
+      "wordset_id": "$ID0",
+      "job_id": "zorvak",
+      "entry_count": 1,
+      "expires_at": 1790086400
+    }
+  },
+  "err": null
+}

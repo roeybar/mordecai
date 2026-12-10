@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"empty","in":{"lists":[{"Lang":"en","Category":"synthetic","Terms":["zorvak","blint quor","x.y"]},{"Lang":"he","Category":"synthetic","Terms":["\u05d6\u05e7\u05d6\u05e7","\u05d1\u05e7\u05d6\u05d1","\u05d6\u05e7"]}],"texts":[""]},"want":[false],"err":null}

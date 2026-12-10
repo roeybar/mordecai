@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "mixed",
+  "in": "he\u05d0",
+  "want": "",
+  "err": "sentinel:textnorm.ErrLangCode"
+}

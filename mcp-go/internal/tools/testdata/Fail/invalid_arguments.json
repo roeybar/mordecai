@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "invalid_arguments",
+  "in": {
+    "code": "INVALID_ARGUMENTS"
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "INVALID_ARGUMENTS",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

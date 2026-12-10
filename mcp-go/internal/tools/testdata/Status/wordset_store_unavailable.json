@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "wordset_store_unavailable",
+  "in": {
+    "code": "WORDSET_STORE_UNAVAILABLE"
+  },
+  "want": 503,
+  "err": null
+}

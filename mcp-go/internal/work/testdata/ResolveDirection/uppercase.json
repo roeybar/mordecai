@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"uppercase","in":{"requested":"EN2HE","languages":["en","he"],"text":"Lumen"},"want":{"From":"","To":""},"err":"sentinel:work.ErrDirection"}

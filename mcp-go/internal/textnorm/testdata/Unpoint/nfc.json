@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "nfc",
+  "in": "cafe\u0301",
+  "want": "caf\u00e9",
+  "err": null
+}

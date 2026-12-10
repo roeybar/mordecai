@@ -1,0 +1,19 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "aggregate-100",
+  "in": {
+    "name": "make-wordset",
+    "fixture": "aggregate-100",
+    "rule": "100 unique pairs: repeat Lumen/HT1, take 77 code points, append a zero-padded 3-digit index; each side is exactly 80 code points."
+  },
+  "want": {
+    "is_error": false,
+    "body": {
+      "wordset_id": "$ID0",
+      "job_id": "J1",
+      "entry_count": 100,
+      "expires_at": 1790000600
+    }
+  },
+  "err": null
+}

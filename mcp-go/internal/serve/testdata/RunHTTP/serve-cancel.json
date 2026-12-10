@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "serve-cancel",
+  "in": {},
+  "want": null,
+  "err": null
+}

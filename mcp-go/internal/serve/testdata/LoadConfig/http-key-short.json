@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "http-key-short",
+  "in": {
+    "args": [
+      "--transport",
+      "http"
+    ],
+    "key": "short"
+  },
+  "want": null,
+  "err": "type:*serve.UsageError"
+}

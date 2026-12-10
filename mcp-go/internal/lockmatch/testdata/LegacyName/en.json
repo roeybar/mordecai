@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "en",
+  "in": {
+    "From": "en",
+    "To": "he"
+  },
+  "want": {
+    "name": "en2he",
+    "ok": true
+  },
+  "err": null
+}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"source-and-tools","in":{"files":{".check/cache.go":"broken","testdata/hidden.go":"broken","devtools/deps/deps.go":"//go:build tools\n\npackage deps",".lane-temp/x.go":"broken","a/a_test.go":"package a","a/a.go":"package a"}},"want":["a/a.go","a/a_test.go","devtools/deps/deps.go"],"err":null}

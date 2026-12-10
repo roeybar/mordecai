@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "ascii-help",
+  "in": {},
+  "want": "c35911ae446b99e78a9144e09bc71efbb31aac6bcea6fcac8ddc422024e4306f",
+  "err": null
+}

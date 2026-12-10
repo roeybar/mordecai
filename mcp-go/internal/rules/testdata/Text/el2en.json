@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"el2en","in":{"direction":{"From":"el","To":"en"},"output_niqqud":false},"want":{"sha256":"5b6c71105389538f908291ef8bedb4c127c51703ec124799bf8bcd5f176d99ee","bytes":1298},"err":null}

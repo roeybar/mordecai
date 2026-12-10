@@ -1,0 +1,35 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "corrupt",
+  "in": {
+    "setup": [
+      {
+        "path": "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json",
+        "data": "{"
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "id": "ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "want": {
+    "value": {
+      "ID": "",
+      "JobID": "",
+      "Languages": [
+        "",
+        ""
+      ],
+      "CreatedAt": 0,
+      "ExpiresAt": 0,
+      "Pairs": null
+    },
+    "files": {
+      "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json": "{"
+    },
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:wordset.ErrCorrupt"
+}

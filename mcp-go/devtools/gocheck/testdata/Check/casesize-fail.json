@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"casesize-fail","in":{"rule":"casesize","landed":"K1","files":{},"large":{"testdata/X/case.json":65537}},"want":["testdata/X/case.json: casesize: fixture exceeds 65536 bytes"],"err":null}

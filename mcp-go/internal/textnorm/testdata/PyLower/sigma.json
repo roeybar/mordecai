@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "sigma",
+  "in": "\u03a3",
+  "want": "\u03c3",
+  "err": null
+}

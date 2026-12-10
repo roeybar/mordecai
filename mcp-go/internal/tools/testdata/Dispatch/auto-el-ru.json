@@ -1,0 +1,35 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto-el-ru",
+  "in": {
+    "name": "translate",
+    "raw": "{\"text\":\"\\u03b6\\u03bf\\u03c1\\u03b2\\u03ac\\u03ba\",\"wordset_id\":\"$ID0\"}",
+    "setup": [
+      {
+        "JobID": "J1",
+        "Languages": [
+          "el",
+          "ru"
+        ],
+        "Entries": [
+          {
+            "A": "\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba",
+            "B": "\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431"
+          }
+        ],
+        "ExpiresIn": 600
+      }
+    ],
+    "lists": []
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "INVALID_ARGUMENTS",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

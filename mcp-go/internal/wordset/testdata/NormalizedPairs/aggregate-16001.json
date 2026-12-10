@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"aggregate-16001","in":{"languages":["en","he"],"entries":[],"aggregate":{"fixture":"aggregate","pairs":40,"source_len":200,"target_len":200,"extra":1}},"want":null,"err":"sentinel:wordset.ErrAggregate"}

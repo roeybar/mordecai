@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"empty-array","in":{"type":"json","value":[]},"want":{"text":"[]","nil":false},"err":null}

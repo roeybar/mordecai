@@ -1,0 +1,4 @@
+go test fuzz v1
+string("\u03bb\u03bf\u03c2 x")
+string("\u039b\u039f\u03a3")
+string("en")

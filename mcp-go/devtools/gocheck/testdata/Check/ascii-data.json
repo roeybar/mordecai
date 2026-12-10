@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"ascii-data","in":{"rule":"ascii","landed":"K1 K2","files":{"internal/rules/text/x.txt":"\u05d0","internal/scan/floor/y.txt":"\u05d0"},"large":{}},"want":[],"err":null}

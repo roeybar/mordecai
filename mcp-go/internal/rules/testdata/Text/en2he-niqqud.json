@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"en2he-niqqud","in":{"direction":{"From":"en","To":"he"},"output_niqqud":true},"want":{"sha256":"85ddadfd2374551f5545c03bbd5f036bb75334f43219c3e60b0aab6f0e91e65d","bytes":1640},"err":null}

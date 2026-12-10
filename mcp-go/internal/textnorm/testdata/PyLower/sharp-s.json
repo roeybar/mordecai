@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "sharp-s",
+  "in": "\u1e9e",
+  "want": "\u00df",
+  "err": null
+}

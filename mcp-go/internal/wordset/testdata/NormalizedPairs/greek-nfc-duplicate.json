@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"greek-nfc-duplicate","in":{"languages":["el","ru"],"entries":[{"A":"\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba","B":"\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431"},{"A":"\u03b6\u03bf\u03c1\u03b2\u03b1\u0301\u03ba","B":"\u041b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431"}]},"want":null,"err":"sentinel:wordset.ErrDuplicateTerm"}

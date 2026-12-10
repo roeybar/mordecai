@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"invalid-utf8","in":{"name":"en.synthetic.txt","data":""},"want":{"list":{"Lang":"","Category":"","Terms":null},"ok":false},"err":"sentinel:scan.ErrNotUTF8","in_b64":"/w=="}

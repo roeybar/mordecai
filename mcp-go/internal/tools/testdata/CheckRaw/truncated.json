@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "truncated",
+  "in": {
+    "raw_b64": "8JA="
+  },
+  "want": null,
+  "err": "sentinel:tools.errInvalid"
+}

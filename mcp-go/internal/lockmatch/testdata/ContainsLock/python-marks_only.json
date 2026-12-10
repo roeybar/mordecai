@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-marks_only",
+  "in": {
+    "text": "\u05d0\u05b0",
+    "term": "\u05d0",
+    "lang": "he"
+  },
+  "want": true,
+  "err": null
+}

@@ -1,0 +1,3 @@
+{"schema":"mordecai-case/1","name":"synthetic-empty","in":{"files":{"floor/en.child_safety.txt":"zorvak\n","floor/en.sexual.txt":"blint quor\nx.y\n","floor/he.child_safety.txt":"","floor/he.sexual.txt":"\u05d1\u05e7\u05d6\u05d1\n\u05d6\u05e7\n"}},"want":null,"err":"value:scan.Error:embedded-list-has-no-terms",
+"note":"Synthetic edge case: an empty third list must fail closed with no partial lists returned."
+}

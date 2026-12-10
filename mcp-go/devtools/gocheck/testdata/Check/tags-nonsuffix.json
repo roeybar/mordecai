@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"tags-nonsuffix","in":{"landed":"K1","rule":"buildtags","files":{"devtools/layers.txt":"core internal/pure K1\n","internal/pure/pure_linux_helpers.go":"package pure\n"}},"want":[],"err":null}

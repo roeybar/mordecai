@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "unknown",
+  "in": {
+    "code": "UNRECOGNIZED"
+  },
+  "want": 500,
+  "err": null
+}

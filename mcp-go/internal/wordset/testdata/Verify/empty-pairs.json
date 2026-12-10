@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"empty-pairs","in":{"ID":"ws_00000000000000000000000000000000","JobID":"J1","Languages":["en","he"],"CreatedAt":1790000000,"ExpiresAt":1790086400,"Pairs":[]},"want":null,"err":"sentinel:wordset.ErrCorrupt"}

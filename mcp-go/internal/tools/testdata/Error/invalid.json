@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "invalid",
+  "in": {
+    "text": "invalid arguments"
+  },
+  "want": "invalid arguments",
+  "err": null
+}

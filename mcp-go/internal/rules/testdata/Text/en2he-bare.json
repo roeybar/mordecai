@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"en2he-bare","in":{"direction":{"From":"en","To":"he"},"output_niqqud":false},"want":{"sha256":"0ff4d086710647536be42af81d10458984fd3217b3c00bd6c27f910f2f3ccb2d","bytes":1461},"err":null}

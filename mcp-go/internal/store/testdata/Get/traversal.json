@@ -1,0 +1,35 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "traversal",
+  "in": {
+    "setup": [
+      {
+        "path": "notes.json",
+        "data": "private bytes"
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "id": "../notes"
+  },
+  "want": {
+    "value": {
+      "ID": "",
+      "JobID": "",
+      "Languages": [
+        "",
+        ""
+      ],
+      "CreatedAt": 0,
+      "ExpiresAt": 0,
+      "Pairs": null
+    },
+    "files": {
+      "notes.json": "private bytes"
+    },
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:wordset.ErrUnavailable"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "unknown-method",
+  "in": {
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"PRIVATE-7f3a\",\"params\":{}}"
+  },
+  "want": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "error": {
+      "code": -32601,
+      "message": "PROTOCOL_ERROR"
+    }
+  },
+  "err": null
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "english",
+  "in": "Lumenprobe",
+  "want": {
+    "From": "en",
+    "To": "he"
+  },
+  "err": null
+}

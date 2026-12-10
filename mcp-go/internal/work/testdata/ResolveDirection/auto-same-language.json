@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"auto-same-language","in":{"requested":"auto","languages":["en","en"],"text":"Lumen"},"want":{"From":"","To":""},"err":"sentinel:work.ErrDirection"}

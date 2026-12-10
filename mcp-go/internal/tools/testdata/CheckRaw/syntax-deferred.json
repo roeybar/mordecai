@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "syntax-deferred",
+  "in": {
+    "raw": "not-json"
+  },
+  "want": null,
+  "err": null
+}

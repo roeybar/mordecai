@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"empty-pairs","in":{"wordset":{"ID":"ws_00000000000000000000000000000000","JobID":"J1","Languages":["en","he"],"CreatedAt":1790000000,"ExpiresAt":1790086400,"Pairs":[]},"text":"Lumen","context":null,"domain":null,"correlation":null},"want":["Lumen","J1"],"err":null}

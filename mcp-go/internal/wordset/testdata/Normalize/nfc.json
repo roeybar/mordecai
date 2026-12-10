@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"nfc","in":"Cafe\u0301","want":"Caf\u00e9","err":null}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"bad-first","in":["e","he"],"want":["",""],"err":"sentinel:wordset.ErrLanguage"}

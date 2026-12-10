@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "pt",
+  "in": "pt-BR",
+  "want": "pt-br",
+  "err": null
+}

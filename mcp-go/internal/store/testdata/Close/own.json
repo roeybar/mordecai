@@ -1,0 +1,22 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "own",
+  "in": {
+    "setup": [
+      {
+        "path": "mordecai-mcp.owner/ac72368a586a18c19088393573ce0307.json",
+        "data": "{\"pid\":1,\"token\":\"ac72368a586a18c19088393573ce0307\"}\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": null,
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

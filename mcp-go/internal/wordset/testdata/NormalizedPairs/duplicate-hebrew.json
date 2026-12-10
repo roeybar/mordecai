@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"duplicate-hebrew","in":{"languages":["en","he"],"entries":[{"A":"Lumen","B":"\u05d6\u05e7\u05d6\u05e7"},{"A":"Zorvak","B":"\u05d6\u05e7\u05d6\u05e7"}]},"want":null,"err":"sentinel:wordset.ErrDuplicateHebrew"}

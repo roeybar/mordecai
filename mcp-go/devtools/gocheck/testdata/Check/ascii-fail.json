@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"ascii-fail","in":{"rule":"ascii","landed":"K1","files":{"testdata/x.json":"\u05d0"},"large":{}},"want":["testdata/x.json: ascii: non-ASCII byte"],"err":null}

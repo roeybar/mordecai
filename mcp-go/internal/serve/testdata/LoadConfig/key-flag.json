@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "key-flag",
+  "in": {
+    "args": [
+      "--http-key",
+      "PRIVATE-7f3a"
+    ]
+  },
+  "want": null,
+  "err": "type:*serve.UsageError"
+}

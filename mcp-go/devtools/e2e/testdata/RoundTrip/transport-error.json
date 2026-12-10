@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "transport-error",
+  "in": {
+    "fixture": "transport-error"
+  },
+  "want": null,
+  "err": "sentinel:e2e.test.transport"
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "content_rejected",
+  "in": {
+    "code": "CONTENT_REJECTED"
+  },
+  "want": 422,
+  "err": null
+}

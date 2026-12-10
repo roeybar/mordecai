@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "prefix-backtracking",
+  "in": {
+    "text": "\u05db\u05e9\u05d2\u05d6",
+    "term": "\u05e9\u05d2\u05d6",
+    "lang": "he"
+  },
+  "want": true,
+  "err": null
+}

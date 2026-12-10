@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "middle",
+  "in": "A\u03a3B",
+  "want": "a\u03c3b",
+  "err": null
+}

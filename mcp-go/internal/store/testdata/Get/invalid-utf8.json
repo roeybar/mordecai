@@ -1,0 +1,36 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "invalid-utf8",
+  "in": {
+    "setup": [
+      {
+        "path": "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json",
+        "data_b64": "eyJmb3JtYXQiOiJtb3JkZWNhaS13b3Jkc2V0LzEiLCJ3b3Jkc2V0X2lkIjoid3NfYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmIiLCJqb2JfaWQiOiJKMCIsImxhbmd1YWdlcyI6WyJlbiIsImhlIl0sImNyZWF0ZWRfYXQiOjE3ODk5OTk5MDAsImV4cGlyZXNfYXQiOjE3OTAwMDA1MDAsImVudHJpZXMiOltbIkx1bf9lbiIsIteW16fXltenIl1dfQo="
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "id": "ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "want": {
+    "value": {
+      "ID": "",
+      "JobID": "",
+      "Languages": [
+        "",
+        ""
+      ],
+      "CreatedAt": 0,
+      "ExpiresAt": 0,
+      "Pairs": null
+    },
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ],
+    "files_b64": {
+      "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json": "eyJmb3JtYXQiOiJtb3JkZWNhaS13b3Jkc2V0LzEiLCJ3b3Jkc2V0X2lkIjoid3NfYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmIiLCJqb2JfaWQiOiJKMCIsImxhbmd1YWdlcyI6WyJlbiIsImhlIl0sImNyZWF0ZWRfYXQiOjE3ODk5OTk5MDAsImV4cGlyZXNfYXQiOjE3OTAwMDA1MDAsImVudHJpZXMiOltbIkx1bf9lbiIsIteW16fXltenIl1dfQo="
+    }
+  },
+  "err": "sentinel:wordset.ErrCorrupt"
+}

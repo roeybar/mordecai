@@ -1,0 +1,28 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "bad-id",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0,
+    "id": "not-an-id"
+  },
+  "want": {
+    "value": {
+      "ID": "",
+      "JobID": "",
+      "Languages": [
+        "",
+        ""
+      ],
+      "CreatedAt": 0,
+      "ExpiresAt": 0,
+      "Pairs": null
+    },
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:wordset.ErrUnavailable"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "same-langs",
+  "in": {
+    "langs": [
+      "en",
+      "en"
+    ],
+    "pairs": [
+      {
+        "A": "Light",
+        "B": "\u05d0\u05d5\u05e8"
+      },
+      {
+        "A": "Light probe",
+        "B": "\u05d2\u05e9\u05d5\u05e9 \u05d0\u05d5\u05e8"
+      },
+      {
+        "A": "Absent",
+        "B": "\u05d7\u05e1\u05e8"
+      }
+    ],
+    "direction": {
+      "From": "en",
+      "To": "he"
+    }
+  },
+  "want": [],
+  "err": "sentinel:lockmatch.ErrSameLanguage"
+}

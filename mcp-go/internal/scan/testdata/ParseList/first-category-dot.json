@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"first-category-dot","in":{"name":"en.synthetic.extra.txt","data":"zorvak\n"},"want":{"list":{"Lang":"en","Category":"synthetic.extra","Terms":["zorvak"]},"ok":true},"err":null}

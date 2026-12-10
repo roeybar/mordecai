@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"casesize-vectors","in":{"rule":"casesize","landed":"K1 K2","files":{},"large":{"vectors/testdata/reference/k/case.json":1048577}},"want":["vectors/testdata/reference/k/case.json: casesize: file exceeds 1048576 bytes"],"err":null}

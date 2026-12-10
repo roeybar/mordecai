@@ -1,0 +1,20 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "unknown",
+  "in": {
+    "name": "PRIVATE-7f3a",
+    "raw": "{}",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "UNKNOWN_TOOL",
+        "status": 404
+      }
+    }
+  },
+  "err": null
+}

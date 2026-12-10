@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "deadline",
+  "in": {
+    "name": "list-wordsets",
+    "raw": "{}",
+    "context": "expired"
+  },
+  "want": null,
+  "err": "sentinel:context.DeadlineExceeded"
+}

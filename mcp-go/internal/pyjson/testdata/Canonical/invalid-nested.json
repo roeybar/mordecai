@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"invalid-nested","in":{"type":"invalid-nested","value":null},"want":{"text":"","nil":true},"err":"sentinel:pyjson.ErrInvalidUTF8","in_b64":"/w=="}

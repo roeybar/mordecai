@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"casesize-boundary","in":{"rule":"casesize","landed":"K1 K2","files":{},"large":{"testdata/X/case.json":65536,"vectors/testdata/reference/k/case.json":1048576}},"want":[],"err":null}

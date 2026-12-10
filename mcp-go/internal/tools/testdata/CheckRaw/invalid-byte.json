@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "invalid-byte",
+  "in": {
+    "raw_b64": "/w=="
+  },
+  "want": null,
+  "err": "sentinel:tools.errInvalid"
+}

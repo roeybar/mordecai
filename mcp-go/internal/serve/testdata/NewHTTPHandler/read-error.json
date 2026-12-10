@@ -1,0 +1,30 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "read-error",
+  "in": {
+    "method": "POST",
+    "path": "/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Authorization": [
+        "Bearer 0123456789abcdef0123456789abcdef"
+      ]
+    },
+    "fixture": "read-error"
+  },
+  "want": {
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "PROTOCOL_ERROR",
+        "status": 400
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

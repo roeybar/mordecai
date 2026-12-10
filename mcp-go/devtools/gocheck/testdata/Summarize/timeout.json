@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"timeout","in":{"output":"signal: killed","op":"test","memory":1152,"artifacts":"/check/runs/example","exit":124},"want":{"text":"check test race=0 result=TIMEOUT mem=1152m mem_peak=na\npackages run pass fail skip cached\n0 0 0 0 0 0\nartifacts: /check/runs/example/\n","result":"TIMEOUT","code":5},"err":null}

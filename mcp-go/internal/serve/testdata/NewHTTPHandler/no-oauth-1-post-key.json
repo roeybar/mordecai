@@ -1,0 +1,29 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "no-oauth-1-post-key",
+  "in": {
+    "method": "POST",
+    "path": "/.well-known/oauth-protected-resource/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Authorization": [
+        "Bearer 0123456789abcdef0123456789abcdef"
+      ]
+    }
+  },
+  "want": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "PROTOCOL_ERROR",
+        "status": 404
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

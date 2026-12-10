@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty-mismatch",
+  "in": {
+    "langs": [
+      "en",
+      "he"
+    ],
+    "pairs": [],
+    "direction": {
+      "From": "fr",
+      "To": "de"
+    }
+  },
+  "want": [],
+  "err": "sentinel:lockmatch.ErrDirectionMismatch"
+}

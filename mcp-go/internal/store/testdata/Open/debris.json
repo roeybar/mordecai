@@ -1,0 +1,102 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "debris",
+  "in": {
+    "setup": [
+      {
+        "path": ".claim-3",
+        "dir": true,
+        "age": 61
+      },
+      {
+        "path": ".claim-3/claim.json",
+        "data": "old",
+        "age": 61
+      },
+      {
+        "path": ".claim-4",
+        "dir": true,
+        "age": 59
+      },
+      {
+        "path": ".claim-4/claim.json",
+        "data": "young",
+        "age": 59
+      },
+      {
+        "path": ".stale-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json",
+        "data": "old",
+        "age": 61
+      },
+      {
+        "path": ".released-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json",
+        "data": "old",
+        "age": 61
+      },
+      {
+        "path": ".stale-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json",
+        "data": "young",
+        "age": 59
+      },
+      {
+        "path": ".released-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json",
+        "data": "young",
+        "age": 59
+      },
+      {
+        "path": "wordsets/.tmp-old",
+        "data": "old",
+        "age": 61
+      },
+      {
+        "path": "wordsets/.tmp-young",
+        "data": "young",
+        "age": 59
+      },
+      {
+        "path": ".claim-5",
+        "dir": true,
+        "age": 60
+      },
+      {
+        "path": ".claim-5/claim.json",
+        "data": "boundary",
+        "age": 60
+      },
+      {
+        "path": "notes.txt",
+        "data": "keep",
+        "age": 100
+      },
+      {
+        "path": "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json",
+        "data": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999900,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n",
+        "age": 100
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": true,
+    "files": {
+      ".claim-4/claim.json": "young",
+      ".stale-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json": "young",
+      ".released-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json": "young",
+      "wordsets/.tmp-young": "young",
+      ".claim-5/claim.json": "boundary",
+      "notes.txt": "keep",
+      "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"job_id\":\"J0\",\"languages\":[\"en\",\"he\"],\"created_at\":1789999900,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n",
+      "mordecai-mcp.owner/ac72368a586a18c19088393573ce0307.json": "{\"pid\":1,\"token\":\"ac72368a586a18c19088393573ce0307\"}\n",
+      ".claim-3/claim.json": "old"
+    },
+    "dirs": [
+      ".claim-3",
+      ".claim-4",
+      ".claim-5",
+      "mordecai-mcp.owner",
+      "wordsets"
+    ]
+  },
+  "err": null
+}

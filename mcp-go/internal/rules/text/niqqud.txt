@@ -1,0 +1,1 @@
+Mark every Hebrew word with full niqqud (nikud) - vowel pointing. Use the standard modern Hebrew niqqud system. This is mandatory for this request; do not output bare consonants.

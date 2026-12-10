@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "capture",
+  "in": {
+    "body": "Lumen"
+  },
+  "want": {
+    "n": 5,
+    "buffered": 5,
+    "overflow": false
+  },
+  "err": null
+}

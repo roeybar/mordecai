@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "upper",
+  "in": "EN",
+  "want": "en",
+  "err": null
+}

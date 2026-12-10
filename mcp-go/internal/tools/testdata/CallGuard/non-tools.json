@@ -1,0 +1,19 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "non-tools",
+  "in": {
+    "method": "tools/list",
+    "request": "other",
+    "name": ""
+  },
+  "want": {
+    "called": true,
+    "result": {
+      "is_error": false,
+      "body": {
+        "pass": true
+      }
+    }
+  },
+  "err": null
+}

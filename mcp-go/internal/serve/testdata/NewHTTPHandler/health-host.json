@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "health-host",
+  "in": {
+    "method": "GET",
+    "path": "/health",
+    "host": "example.com:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {}
+  },
+  "want": {
+    "status": 421,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "HOST_DENIED",
+        "status": 421
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

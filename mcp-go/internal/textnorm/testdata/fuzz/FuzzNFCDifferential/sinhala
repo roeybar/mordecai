@@ -1,0 +1,2 @@
+go test fuzz v1
+string("\u0dd9\u0dcf")

@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "dependencies",
+  "in": {
+    "text": "tools: store and scanner are required"
+  },
+  "want": "tools: store and scanner are required",
+  "err": null
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "min-subtag",
+  "in": "ab-1",
+  "want": "ab-1",
+  "err": null
+}

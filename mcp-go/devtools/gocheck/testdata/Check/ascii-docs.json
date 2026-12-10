@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"ascii-docs","in":{"rule":"ascii","landed":"K1 K2","files":{"README.md":"\u05d0"},"large":{}},"want":["README.md: ascii: non-ASCII byte"],"err":null}

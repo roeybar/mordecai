@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "dotted-i-missing",
+  "in": {
+    "text": "ix",
+    "term": "\u0130x",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

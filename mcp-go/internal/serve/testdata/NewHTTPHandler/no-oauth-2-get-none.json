@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "no-oauth-2-get-none",
+  "in": {
+    "method": "GET",
+    "path": "/.well-known/oauth-authorization-server",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {}
+  },
+  "want": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "PROTOCOL_ERROR",
+        "status": 404
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

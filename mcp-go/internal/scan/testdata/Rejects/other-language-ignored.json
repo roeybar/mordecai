@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"other-language-ignored","in":{"lists":[{"Lang":"ru","Category":"synthetic","Terms":["zorvak"]}],"texts":["zorvak"]},"want":[false],"err":null}

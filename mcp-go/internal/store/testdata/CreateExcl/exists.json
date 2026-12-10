@@ -1,0 +1,26 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "exists",
+  "in": {
+    "setup": [
+      {
+        "path": "out",
+        "data": "original"
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "path": "out",
+    "text": "replace"
+  },
+  "want": {
+    "value": null,
+    "files": {
+      "out": "original"
+    },
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:os.ErrExist"
+}

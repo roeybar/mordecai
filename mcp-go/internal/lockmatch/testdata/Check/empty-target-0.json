@@ -1,0 +1,35 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty-target-0",
+  "in": {
+    "source": "Lumenprobe",
+    "translation": "",
+    "locks": [
+      {
+        "Source": {
+          "Lang": "en",
+          "Term": "Lumenprobe"
+        },
+        "Target": {
+          "Lang": "he",
+          "Term": "\u05b0"
+        }
+      }
+    ]
+  },
+  "want": {
+    "entries": [
+      {
+        "index": 0,
+        "source_present": true,
+        "status": "missing"
+      }
+    ],
+    "landed": 0,
+    "missing": 1,
+    "applicable_missing": [
+      0
+    ]
+  },
+  "err": null
+}

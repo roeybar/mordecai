@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "malformed-after-valid",
+  "in": {
+    "body": "{\"id\":1}\n{\"text\":PRIVATE-7f3a}\n{\"id\":2}\n"
+  },
+  "want": {
+    "output": "{\"id\":1}\n",
+    "remaining": "{\"id\":2}\n"
+  },
+  "err": "type:*json.SyntaxError"
+}

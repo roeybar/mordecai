@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-he_no_case",
+  "in": {
+    "text": "Alpha",
+    "term": "alpha",
+    "lang": "he"
+  },
+  "want": false,
+  "err": null
+}

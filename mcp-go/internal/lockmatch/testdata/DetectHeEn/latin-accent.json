@@ -1,0 +1,10 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "latin-accent",
+  "in": "cafe\u0301",
+  "want": {
+    "From": "en",
+    "To": "he"
+  },
+  "err": null
+}

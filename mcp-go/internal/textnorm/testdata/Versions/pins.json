@@ -1,0 +1,10 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "pins",
+  "in": {},
+  "want": [
+    "15.0.0",
+    "15.0.0"
+  ],
+  "err": null
+}

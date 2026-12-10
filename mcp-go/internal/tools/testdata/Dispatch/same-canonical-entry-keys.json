@@ -1,0 +1,20 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "same-canonical-entry-keys",
+  "in": {
+    "name": "make-wordset",
+    "raw": "{\"job_id\":\" J1 \",\"entries\":[{\"EL\":\"\\u03b6\\u03bf\\u03c1\\u03b2\\u03ac\\u03ba\",\"el\":\"\\u03b6\\u03bf\\u03c1\\u03b2\\u03ac\\u03ba\"}],\"languages\":[\"el\",\"ru\"]}",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "INVALID_ARGUMENTS",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

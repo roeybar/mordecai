@@ -1,9 +1,33 @@
 # mordecai
 
-**Make your agent translate like a native speaker.**
+**The MCP server for your translating agent is here!**
 
-Translation goes wrong on words that share a spelling but not a meaning. Hebrew written without vowel points is full of them, and English has its own. A native speaker reads the whole sentence before choosing a meaning, and mordecai does the same: it finds the candidate readings of each word, picks one reading per word from the words around it, has the model that writes the translation use those senses, and checks that they made it into the output. An MCP server that brings this to your own agent, with your locked terms checked in its output, is coming.
+Give your agent private, expiring wordsets of locked term pairs for any language
+written with spaces between words.
+The server never calls a model and ships no lexicon; your agent writes the translation.
 
+- `make-wordset` saves an expiring wordset of locked term pairs.
+- `translate` is a prepare tool: it returns the source text, fixed rules and private
+  locked terms for your agent to translate.
+- `check-translation` checks locked-term presence and returns `applicable_missing`
+  indexes so your agent can revise its translation and check again.
+- `list-wordsets` lists live wordsets and metadata without terms; `read-wordset`
+  reads one live wordset's metadata and stored pairs.
+
+English (`en`) and Hebrew (`he`) behave exactly as the Python reference and are
+checked against vectors from it. Other language tags run on generic rules.
+
+### Use it with your agent
+
+See the [MCP server README](mcp-go/README.md) and [setup guide](mcp-go/SETUP.md)
+for building and attaching it to your agent over stdio or local HTTP on the
+loopback address with a bearer key. Stdio is the default and needs no HTTP key.
+
+### Explore the demo
+
+The web demo, API and toolkit below show the sense-picking mechanism (choosing
+one meaning per word from the words around it) on an example frame set with a
+toy solver.
 This public toolkit is a demo on an example frame set, not the full mordecai; for the full project, contact the author.
 
 ## Two sentences to try in your translator
@@ -78,7 +102,7 @@ A frame is a nested JSON document with a canonical key: a hash over its semantic
 
 ## What the demo shows
 
-The output line is a word-by-word gloss built from the demo frames, not a translation. Under the output, "How each word was read" lists each word that has candidates in the frame store, with the solver's pick, the sequential baseline (the first candidate) marked "differs" or "same", and all candidates. The demo frames (`api/mordecai/demo_data/demo_frames.json`) were hand-made for the three example sentences; their types, priors and slot bindings were hand-set for those sentences, so the demo shows the mechanism and is not an accuracy result. The solver is a toy: each slot binds the nearest word on one side, skipping function words, and an exact dynamic program picks the best assignment. Apart from four readings taken from the reviewed golden items, the Hebrew readings in the demo frames are hand-made and not reviewed by a speaker.
+The output line is a word-by-word gloss built from the demo frames, not a translation. Under the output, "How each word was read" lists each word that has candidates in the frame store, with the solver's pick, the sequential baseline (the first candidate) marked "differs" or "same", and all candidates. The demo frames (`api/mordecai/demo_data/demo_frames.json`) were hand-made for the three example sentences and two readings of the barber golden item; their types, priors and slot bindings were hand-set for those, so the demo shows the mechanism and is not an accuracy result. The solver is a toy: each slot binds the nearest word on one side, skipping function words, and an exact dynamic program picks the best assignment. Apart from four readings taken from the reviewed golden items, the Hebrew readings in the demo frames are hand-made and not reviewed by a speaker.
 
 ## Configuration
 

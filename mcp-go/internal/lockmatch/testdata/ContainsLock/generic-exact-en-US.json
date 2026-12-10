@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "generic-exact-en-US",
+  "in": {
+    "text": "Lock",
+    "term": "lock",
+    "lang": "en-US"
+  },
+  "want": false,
+  "err": null
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "underscore",
+  "in": "en_US",
+  "want": "",
+  "err": "sentinel:textnorm.ErrLangCode"
+}

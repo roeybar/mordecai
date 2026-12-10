@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "unknown_tool",
+  "in": {
+    "code": "UNKNOWN_TOOL"
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "UNKNOWN_TOOL",
+        "status": 404
+      }
+    }
+  },
+  "err": null
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "work_unavailable",
+  "in": {
+    "code": "WORK_UNAVAILABLE"
+  },
+  "want": 503,
+  "err": null
+}

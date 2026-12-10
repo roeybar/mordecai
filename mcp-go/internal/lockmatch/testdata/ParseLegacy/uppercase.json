@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "uppercase",
+  "in": "EN2HE",
+  "want": {
+    "Auto": false,
+    "Dir": {
+      "From": "",
+      "To": ""
+    }
+  },
+  "err": "sentinel:lockmatch.ErrDirectionName"
+}

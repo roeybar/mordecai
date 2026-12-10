@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"number-empty","in":{"type":"number","value":""},"want":{"text":"","nil":true},"err":"sentinel:pyjson.ErrUnsupported"}

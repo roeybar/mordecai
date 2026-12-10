@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "max-subtags",
+  "in": "abcdefgh-12345678-abcdefgh-12345678",
+  "want": "abcdefgh-12345678-abcdefgh-12345678",
+  "err": null
+}

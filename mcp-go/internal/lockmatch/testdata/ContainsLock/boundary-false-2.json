@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "boundary-false-2",
+  "in": {
+    "text": "Lock_",
+    "term": "Lock",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

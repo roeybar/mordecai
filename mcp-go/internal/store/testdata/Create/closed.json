@@ -1,0 +1,42 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "closed",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0,
+    "input": {
+      "JobID": " J1 ",
+      "Languages": [
+        "en",
+        "he"
+      ],
+      "Entries": [
+        {
+          "A": " Lumen ",
+          "B": " \u05d6\u05e7\u05d6\u05e7 "
+        }
+      ],
+      "ExpiresIn": 600
+    },
+    "closed": true
+  },
+  "want": {
+    "value": {
+      "ID": "",
+      "JobID": "",
+      "Languages": [
+        "",
+        ""
+      ],
+      "CreatedAt": 0,
+      "ExpiresAt": 0,
+      "Pairs": null
+    },
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:store.ErrClosed"
+}

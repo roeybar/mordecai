@@ -1,0 +1,22 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "health-no-key",
+  "in": {
+    "method": "GET",
+    "path": "/health",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {}
+  },
+  "want": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "ready": true
+    },
+    "calls": 0
+  },
+  "err": null
+}

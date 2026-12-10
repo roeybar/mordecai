@@ -1,0 +1,16 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "nil-locks",
+  "in": {
+    "source": "",
+    "translation": "",
+    "locks": null
+  },
+  "want": {
+    "entries": [],
+    "landed": 0,
+    "missing": 0,
+    "applicable_missing": []
+  },
+  "err": null
+}

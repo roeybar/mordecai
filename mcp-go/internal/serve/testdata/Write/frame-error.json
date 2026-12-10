@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "frame-error",
+  "in": {
+    "target": "frame",
+    "chunks": [
+      "{\"id\":2,\"error\":{\"code\":-32602,\"message\":\"PRIVATE-7f3a\"}}\n"
+    ]
+  },
+  "want": {
+    "n": 58,
+    "output": "{\"jsonrpc\":\"2.0\",\"id\":2,\"error\":{\"code\":-32602,\"message\":\"PROTOCOL_ERROR\"}}\n",
+    "drops": 0,
+    "pending": ""
+  },
+  "err": null
+}

@@ -1,0 +1,3 @@
+{"schema":"mordecai-case/1","name":"synthetic-edge-dot-only","in":{"lists":[{"Lang":"en","Category":"synthetic","Terms":["."]}],"texts":[".","x.y"]},"want":[false,true],"err":null,
+"note":"Synthetic edge case: a non-word-only term needs word characters at both edges."
+}

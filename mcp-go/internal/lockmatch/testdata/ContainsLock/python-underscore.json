@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-underscore",
+  "in": {
+    "text": "_Lumenprobe",
+    "term": "Lumenprobe",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "known",
+  "in": {
+    "method": "tools/call",
+    "request": "call",
+    "name": "translate"
+  },
+  "want": {
+    "called": true,
+    "result": {
+      "is_error": false,
+      "body": {
+        "pass": true
+      }
+    }
+  },
+  "err": null
+}

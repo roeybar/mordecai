@@ -1,0 +1,32 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "stops-sdk-length",
+  "in": {
+    "method": "POST",
+    "path": "/mcp",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Authorization": [
+        "Bearer 0123456789abcdef0123456789abcdef"
+      ]
+    },
+    "length": 131073,
+    "sdk_status": 200,
+    "sdk_body": "{\"ok\":true}"
+  },
+  "want": {
+    "status": 413,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "BODY_TOO_LARGE",
+        "status": 413
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

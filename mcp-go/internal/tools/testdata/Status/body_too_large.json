@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "body_too_large",
+  "in": {
+    "code": "BODY_TOO_LARGE"
+  },
+  "want": 413,
+  "err": null
+}

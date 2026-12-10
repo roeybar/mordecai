@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"pass","in":{"op":"build","memory":1152,"artifacts":"/check/runs/example","exit":0},"want":{"text":"check build race=0 result=PASS mem=1152m mem_peak=na\npackages run pass fail skip cached\n0 0 0 0 0 0\nartifacts: /check/runs/example/\n","result":"PASS","code":0},"err":null}

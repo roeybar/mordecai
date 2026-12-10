@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"tests-main","in":{"rule":"testrules","landed":"K1 K2","files":{"devtools/layers.txt":"core internal/pure K1\n","internal/pure/pure_test.go":"package pure\nimport \"testing\"\nfunc TestMain(m *testing.M) { m.Run() }\n"},"large":{}},"want":[],"err":null}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "accent",
+  "in": "\u0391\u03a3\u0301",
+  "want": "\u03b1\u03c2\u0301",
+  "err": null
+}

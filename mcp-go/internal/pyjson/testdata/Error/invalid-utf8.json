@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"invalid-utf8","in":"pyjson: invalid UTF-8","want":"pyjson: invalid UTF-8","err":null}

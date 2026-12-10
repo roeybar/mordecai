@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "length-36",
+  "in": "abcdefgh-abcdefgh-abcdefgh-abcdefg-a",
+  "want": "",
+  "err": "sentinel:textnorm.ErrLangCode"
+}

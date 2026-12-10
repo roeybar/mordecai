@@ -1,0 +1,35 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "languages-not-string",
+  "in": {
+    "setup": [
+      {
+        "path": "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json",
+        "data": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"job_id\":\"J0\",\"languages\":[\"en\",7],\"created_at\":1789999900,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0,
+    "id": "ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "want": {
+    "value": {
+      "ID": "",
+      "JobID": "",
+      "Languages": [
+        "",
+        ""
+      ],
+      "CreatedAt": 0,
+      "ExpiresAt": 0,
+      "Pairs": null
+    },
+    "files": {
+      "wordsets/ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.json": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"job_id\":\"J0\",\"languages\":[\"en\",7],\"created_at\":1789999900,\"expires_at\":1790000500,\"entries\":[[\"Lumen\",\"\u05d6\u05e7\u05d6\u05e7\"]]}\n"
+    },
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:wordset.ErrCorrupt"
+}

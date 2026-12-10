@@ -1,0 +1,10 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "hebrew",
+  "in": "\u05d2\u05e9\u05d5\u05e9 \u05d0\u05d5\u05e8",
+  "want": {
+    "From": "he",
+    "To": "en"
+  },
+  "err": null
+}

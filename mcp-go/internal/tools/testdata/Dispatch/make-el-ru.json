@@ -1,0 +1,20 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "make-el-ru",
+  "in": {
+    "name": "make-wordset",
+    "raw": "{\"job_id\":\"J2\",\"languages\":[\"EL\",\"ru\"],\"entries\":[{\"EL\":\"\\u03b6\\u03bf\\u03c1\\u03b2\\u03ac\\u03ba\",\"ru\":\"\\u043b\\u044e\\u043c\\u0435\\u043d\\u043f\\u0440\\u043e\\u0431\"}],\"expires_in\":60}",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": false,
+    "body": {
+      "wordset_id": "$ID0",
+      "job_id": "J2",
+      "entry_count": 1,
+      "expires_at": 1790000060
+    }
+  },
+  "err": null
+}

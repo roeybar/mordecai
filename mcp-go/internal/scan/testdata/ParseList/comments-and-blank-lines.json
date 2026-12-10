@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"comments-and-blank-lines","in":{"name":"en.synthetic.txt","data":"# synthetic\n\n  ZORVAK  \n Blint Quor \nx.y\n"},"want":{"list":{"Lang":"en","Category":"synthetic","Terms":["zorvak","blint quor","x.y"]},"ok":true},"err":null}

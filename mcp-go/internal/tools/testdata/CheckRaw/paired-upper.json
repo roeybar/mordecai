@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "paired-upper",
+  "in": {
+    "raw": "{\"\\uD83D\\uDE00\":\"Lumen\"}"
+  },
+  "want": null,
+  "err": null
+}

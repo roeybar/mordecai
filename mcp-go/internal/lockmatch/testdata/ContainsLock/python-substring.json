@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-substring",
+  "in": {
+    "text": "XLumenprobeY",
+    "term": "Lumenprobe",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

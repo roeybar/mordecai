@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "punctuation",
+  "in": "\u05c0\u05c3\u05c6",
+  "want": "\u05c0\u05c3\u05c6",
+  "err": null
+}

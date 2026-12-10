@@ -1,0 +1,29 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "foreign-preserved",
+  "in": {
+    "setup": [
+      {
+        "path": "mordecai-mcp.owner/ac72368a586a18c19088393573ce0307.json",
+        "data": "{\"pid\":1,\"token\":\"ac72368a586a18c19088393573ce0307\"}\n"
+      },
+      {
+        "path": "mordecai-mcp.owner/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json",
+        "data": "{\"pid\":9001,\"token\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": null,
+    "files": {
+      "mordecai-mcp.owner/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json": "{\"pid\":9001,\"token\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}\n"
+    },
+    "dirs": [
+      "mordecai-mcp.owner",
+      "wordsets"
+    ]
+  },
+  "err": null
+}

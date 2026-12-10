@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"missing-manifest","in":{"kind":"py_json","files":{}},"want":null,"err":"sentinel:vectors.ErrManifest"}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "existing-cgj",
+  "in": "a\u034f\u0301",
+  "want": "a\u034f\u0301",
+  "err": null
+}

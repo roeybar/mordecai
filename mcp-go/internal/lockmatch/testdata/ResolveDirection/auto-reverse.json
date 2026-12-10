@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto-reverse",
+  "in": {
+    "request": {
+      "Auto": true,
+      "Dir": {
+        "From": "",
+        "To": ""
+      }
+    },
+    "langs": [
+      "he",
+      "en"
+    ],
+    "text": "\u05d2\u05e9\u05d5\u05e9"
+  },
+  "want": {
+    "From": "he",
+    "To": "en"
+  },
+  "err": null
+}

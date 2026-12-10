@@ -1,0 +1,78 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "mixed-profiles",
+  "in": {
+    "source": "Lock \u05d0\u05b0",
+    "translation": "lock \u05d1",
+    "locks": [
+      {
+        "Source": {
+          "Lang": "en",
+          "Term": "LOCK"
+        },
+        "Target": {
+          "Lang": "en",
+          "Term": "LOCK"
+        }
+      },
+      {
+        "Source": {
+          "Lang": "fr",
+          "Term": "\u05d0"
+        },
+        "Target": {
+          "Lang": "fr",
+          "Term": "\u05d1"
+        }
+      },
+      {
+        "Source": {
+          "Lang": "unknown",
+          "Term": "Lock"
+        },
+        "Target": {
+          "Lang": "yi",
+          "Term": "lock"
+        }
+      },
+      {
+        "Source": {
+          "Lang": "he",
+          "Term": "\u05d0"
+        },
+        "Target": {
+          "Lang": "he",
+          "Term": "\u05d1"
+        }
+      }
+    ]
+  },
+  "want": {
+    "entries": [
+      {
+        "index": 0,
+        "source_present": true,
+        "status": "landed"
+      },
+      {
+        "index": 1,
+        "source_present": true,
+        "status": "landed"
+      },
+      {
+        "index": 2,
+        "source_present": true,
+        "status": "landed"
+      },
+      {
+        "index": 3,
+        "source_present": true,
+        "status": "landed"
+      }
+    ],
+    "landed": 4,
+    "missing": 0,
+    "applicable_missing": []
+  },
+  "err": null
+}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"duplicate-lines-retained","in":{"name":"en.synthetic.txt","data":"zorvak\nzorvak\n"},"want":{"list":{"Lang":"en","Category":"synthetic","Terms":["zorvak","zorvak"]},"ok":true},"err":null}

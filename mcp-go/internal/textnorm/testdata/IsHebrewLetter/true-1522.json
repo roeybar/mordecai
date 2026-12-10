@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "true-1522",
+  "in": 1522,
+  "want": true,
+  "err": null
+}

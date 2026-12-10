@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"english-word-affixes","in":{"lists":[{"Lang":"en","Category":"synthetic","Terms":["zorvak","blint quor","x.y"]}],"texts":["xzorvak","zorvakx","zorvak_"]},"want":[false,false,false],"err":null}

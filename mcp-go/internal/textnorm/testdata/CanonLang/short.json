@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "short",
+  "in": "e",
+  "want": "",
+  "err": "sentinel:textnorm.ErrLangCode"
+}

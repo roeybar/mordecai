@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"true","in":{"type":"json","value":true},"want":{"text":"true","nil":false},"err":null}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "length-35",
+  "in": "abcdefgh-abcdefgh-abcdefgh-abcdefgh",
+  "want": "abcdefgh-abcdefgh-abcdefgh-abcdefgh",
+  "err": null
+}

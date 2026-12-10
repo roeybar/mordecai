@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"ignored-language","in":{"lists":[{"Lang":"el","Category":"synthetic","Terms":["zorvak"]}],"texts":["zorvak","\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba"]},"want":[false,false],"err":null}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "script",
+  "in": "zh-Hant-TW",
+  "want": "zh-hant-tw",
+  "err": null
+}

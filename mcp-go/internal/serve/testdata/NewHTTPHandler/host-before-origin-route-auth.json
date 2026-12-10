@@ -1,0 +1,29 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "host-before-origin-route-auth",
+  "in": {
+    "method": "POST",
+    "path": "/.well-known/oauth-protected-resource",
+    "host": "PRIVATE-7f3a:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {
+      "Origin": [
+        "http://PRIVATE-7f3a"
+      ]
+    }
+  },
+  "want": {
+    "status": 421,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "HOST_DENIED",
+        "status": 421
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

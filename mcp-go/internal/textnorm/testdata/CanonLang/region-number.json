@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "region-number",
+  "in": "es-419",
+  "want": "es-419",
+  "err": null
+}

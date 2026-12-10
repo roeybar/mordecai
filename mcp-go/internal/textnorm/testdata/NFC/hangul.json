@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "hangul",
+  "in": "\u1100\u1161\u11a8",
+  "want": "\uac01",
+  "err": null
+}

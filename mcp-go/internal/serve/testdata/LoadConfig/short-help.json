@@ -1,0 +1,21 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "short-help",
+  "in": {
+    "args": [
+      "-h"
+    ]
+  },
+  "want": {
+    "transport": "stdio",
+    "data_dir": "",
+    "listen": "127.0.0.1:8410",
+    "content_filter": true,
+    "show_version": false,
+    "help": true,
+    "key_matches": true,
+    "key_length": 0,
+    "env_reads": []
+  },
+  "err": null
+}

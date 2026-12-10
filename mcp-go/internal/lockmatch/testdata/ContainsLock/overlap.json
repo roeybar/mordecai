@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "overlap",
+  "in": {
+    "text": "xab ab ab",
+    "term": "ab ab",
+    "lang": "en"
+  },
+  "want": true,
+  "err": null
+}

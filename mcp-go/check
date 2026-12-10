@@ -1,0 +1,266 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export MSYS_NO_PATHCONV=1
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+ROOT=$(pwd -P)
+GO=${MCPGO_GO:-go}
+OP=${1:-}
+if (($#)); then shift; fi
+
+usage() {
+    printf '%s\n' \
+        'usage: check <build|vet|fmt|lint|test|stress|fuzz|focus|all|tidy|deps|bin|e2e|race-image|doc> [args]' \
+        'test/stress [pkgs]; focus <pkgs>; fuzz <pkg> <Target>; doc [args]' \
+        'fmt [-w <file.go>...]: write only named module-relative files (no .check or testdata), then list drift' \
+        'deps is the only op that uses the network' \
+        'exits: 0 PASS, 1 FAIL, 2 SETUP, 3 BUILD_ERROR, 4 NO_TESTS, 5 TIMEOUT, 6 OOM' >&2
+    exit 2
+}
+case "$OP" in
+    build|vet|lint|all|tidy|deps|bin|e2e|race-image) (($# == 0)) || usage ;;
+    fmt) if (($#)); then [[ $1 == -w && $# -ge 2 ]] || usage; fi ;;
+    test|stress|doc) ;;
+    focus) (($# > 0)) || usage ;;
+    fuzz) (($# == 2)) || usage ;;
+    *) usage ;;
+esac
+
+native_path() {
+    if command -v cygpath >/dev/null 2>&1; then
+        cygpath -m "$1"
+    else
+        printf '%s\n' "$1"
+    fi
+}
+ROOT=$(native_path "$ROOT")
+export GOTOOLCHAIN=local GOPROXY=off GOFLAGS=-mod=readonly
+export GOENV=off GOTELEMETRY=off CGO_ENABLED=0
+export GOMODCACHE GOCACHE GOTMPDIR
+GOMODCACHE=$(native_path "${MCPGO_MODCACHE:-$ROOT/.check/gomodcache}")
+GOCACHE=$(native_path "$ROOT/.check/gocache")
+GOTMPDIR=$(native_path "$ROOT/.check/tmp")
+if ! version=$("$GO" version 2>&1) || [[ ! $version =~ ^go\ version\ go1\.26\.10\  ]]; then
+    printf 'check %s result=SETUP go1.26.10 required (set MCPGO_GO)\n' "$OP"
+    exit 2
+fi
+RUN=$ROOT/.check/runs/$(date -u +%Y%m%dT%H%M%SZ)-$OP-$$
+mkdir -p "$RUN" "$ROOT/.check/bin" "$GOMODCACHE" "$GOCACHE" "$GOTMPDIR"
+: > "$RUN/stderr.log"
+: > "$RUN/test.json"
+: > "$RUN/report.log"
+
+# The 4096-byte summary cap includes the required lines in report.log (race notice, direct requirements).
+# Keep the artifact line and omit detail lines that do not fit beside it.
+emit_summary() {
+    local line last budget i extra_bytes=0
+    local -a lines extra
+    mapfile -t lines < "$RUN/summary.log"
+    mapfile -t extra < "$RUN/report.log"
+    for line in "${extra[@]}"; do
+        extra_bytes=$((extra_bytes + ${#line} + 1))
+    done
+    last=${lines[${#lines[@]}-1]}
+    budget=$((4096 - extra_bytes - ${#last} - 1))
+    if ((budget < 0)); then
+        printf 'check %s result=SETUP summary metadata exceeds 4096 bytes\n' "$OP"
+        return 2
+    fi
+    for ((i=0; i<${#lines[@]}-1; i++)); do
+        line=${lines[i]}
+        if ((${#line} + 1 <= budget)); then
+            printf '%s\n' "$line"
+            budget=$((budget - ${#line} - 1))
+        fi
+    done
+    for line in "${extra[@]}"; do printf '%s\n' "$line"; done
+    printf '%s\n' "$last"
+}
+
+if ! GOEXE=$("$GO" env GOEXE 2>> "$RUN/stderr.log"); then
+    printf 'check %s result=SETUP cannot read GOEXE\nartifacts: %s/\n' "$OP" "$RUN" > "$RUN/summary.log"
+    emit_summary
+    exit 2
+fi
+CHECKER=$ROOT/.check/bin/gocheck$GOEXE
+if ! "$GO" build -o "$CHECKER" ./devtools/gocheck > "$RUN/bootstrap.log" 2>> "$RUN/stderr.log"; then
+    printf 'check %s result=BUILD_ERROR\nartifacts: %s/\n' "$OP" "$RUN" > "$RUN/summary.log"
+    emit_summary
+    exit 3
+fi
+
+logged() {
+    local name=$1 rc
+    shift
+    if "$@" > "$RUN/$name.log" 2>> "$RUN/stderr.log"; then
+        return 0
+    else
+        rc=$?
+        cat "$RUN/$name.log" >> "$RUN/stderr.log"
+        return "$rc"
+    fi
+}
+
+do_fmt() {
+    local goroot gofmt file resolved relative
+    local -a files targets=()
+    if (($#)); then
+        shift
+        # Validate the entire batch before allowing gofmt to write any target.
+        for file in "$@"; do
+            file=${file//\\//}
+            if [[ $file == /* || $file == *:* || $file != *.go || ! -f $file ]]; then
+                printf '%s\n' 'fmt -w: target must be an existing module-relative .go file' >&2
+                return 2
+            fi
+            case "/${file,,}/" in
+                */.check/*|*/testdata/*)
+                    printf '%s\n' 'fmt -w: .check and testdata targets are excluded' >&2
+                    return 2
+                    ;;
+            esac
+            if ! resolved=$(realpath -e -- "$file" 2>> "$RUN/fmt-resolve.log"); then
+                printf '%s\n' 'fmt -w: cannot resolve target' >&2
+                return 2
+            fi
+            resolved=$(native_path "$resolved")
+            if [[ $resolved != "$ROOT/"* ]]; then
+                printf '%s\n' 'fmt -w: target leaves module' >&2
+                return 2
+            fi
+            relative=${resolved#"$ROOT/"}
+            case "/${relative,,}/" in
+                */.check/*|*/testdata/*)
+                    printf '%s\n' 'fmt -w: resolved .check and testdata targets are excluded' >&2
+                    return 2
+                    ;;
+            esac
+            targets+=("./$file")
+        done
+    fi
+    goroot=$("$GO" env GOROOT)
+    gofmt=$(native_path "$goroot")/bin/gofmt
+    if ((${#targets[@]})); then
+        logged fmt-write "$gofmt" -w "${targets[@]}"
+    fi
+    logged gofiles "$CHECKER" gofiles -root "$ROOT"
+    mapfile -t files < "$RUN/gofiles.log"
+    if ((${#files[@]})); then
+        logged fmt "$gofmt" -l "${files[@]}"
+        if [[ -s $RUN/fmt.log ]]; then
+            cat "$RUN/fmt.log" >> "$RUN/stderr.log"
+            return 1
+        fi
+    fi
+}
+
+do_lint() {
+    local rule
+    for rule in layers noglobals testrules testimports ascii pins casesize buildtags presence; do
+        logged "lint-$rule" "$CHECKER" "$rule" -root "$ROOT" -landed "${MCPGO_LANDED:-}"
+    done
+}
+
+do_build() {
+    logged build "$GO" build ./... || return 3
+}
+
+do_test() {
+    local rc=0 race_rc=0
+    local -a fresh=()
+    if (($# == 0)); then set -- ./...; fi
+    if [[ ${MCPGO_FRESH:-0} == 1 ]]; then fresh=(-count=1); fi
+    "$GO" test -json -shuffle=on -timeout=240s -p 2 "${fresh[@]}" "$@" >> "$RUN/test.json" 2>> "$RUN/stderr.log" || rc=$?
+    if command -v gcc >/dev/null 2>&1; then
+        CGO_ENABLED=1 "$GO" test -json -race -shuffle=on -timeout=240s -p 2 "${fresh[@]}" "$@" >> "$RUN/test.json" 2>> "$RUN/stderr.log" || race_rc=$?
+    else
+        printf '%s\n' 'race CANNOT RUN (no cgo compiler on the host)' >> "$RUN/report.log"
+    fi
+    if ((rc != 0)); then return "$rc"; fi
+    return "$race_rc"
+}
+
+do_stress() {
+    if (($# == 0)); then set -- ./...; fi
+    MCPGO_STRESS=${MCPGO_STRESS:-small} "$GO" test -json -shuffle=on -count=1 -timeout=480s -run 'Stress|Concurrent|WorstCase|NFCDifferentialSeeded' "$@" >> "$RUN/test.json" 2>> "$RUN/stderr.log"
+}
+
+do_bin() {
+    logged bin "$GO" build -o ".check/bin/mordecai-mcp$GOEXE" ./cmd/mordecai-mcp || return 3
+}
+
+run_op() {
+    case "$OP" in
+        build) do_build ;;
+        vet) logged vet "$GO" vet ./... ;;
+        fmt) do_fmt "$@" ;;
+        lint) do_lint ;;
+        test) do_test "$@" ;;
+        stress) do_stress "$@" ;;
+        fuzz) logged fuzz "$GO" test -run='^$' "-fuzz=^$2$" -fuzztime=30s -fuzzminimizetime=5s -parallel=2 -timeout=90s "$1" ;;
+        focus)
+            do_fmt
+            logged vet "$GO" vet "$@"
+            do_lint
+            do_build
+            do_test "$@"
+            ;;
+        all)
+            do_fmt
+            logged vet "$GO" vet ./...
+            do_lint
+            do_build
+            MCPGO_FRESH=1 do_test ./...
+            do_stress ./...
+            ;;
+        tidy)
+            GOFLAGS=-mod=mod logged tidy "$GO" mod tidy
+            "$GO" list -m all > "$RUN/modules.txt"
+            awk '
+                /^[ \t]*require[ \t]*\(/ { block=1; next }
+                block && /^[ \t]*\)/ { block=0; next }
+                /\/\/ indirect/ { next }
+                block && NF >= 2 { print $1 " " $2; next }
+                $1 == "require" && NF >= 3 { print $2 " " $3 }
+            ' go.mod > "$RUN/direct-requirements.log"
+            cat "$RUN/direct-requirements.log" >> "$RUN/report.log"
+            ;;
+        deps)
+            GOFLAGS=-mod=mod GOPROXY=https://proxy.golang.org GOSUMDB=sum.golang.org logged deps-tidy "$GO" mod tidy
+            GOFLAGS=-mod=mod GOPROXY=https://proxy.golang.org GOSUMDB=sum.golang.org logged deps "$GO" mod download all
+            ;;
+        bin) do_bin ;;
+        e2e)
+            do_bin
+            "$GO" run ./devtools/e2e -bin ".check/bin/mordecai-mcp$GOEXE" 2>> "$RUN/stderr.log" | tee "$RUN/e2e.log"
+            ;;
+        race-image)
+            local image
+            image=$(sed -n 's/^GO_IMAGE=//p' devtools/pins)
+            [[ -n $image ]]
+            docker run --rm --network none --cpus 4 --memory 3g \
+                -v "$(native_path "$ROOT"):/src:ro" -v "$GOMODCACHE:/gomodcache" \
+                --tmpfs /tmp:rw,exec,size=1g -e GOCACHE=/tmp/gocache -e GOMODCACHE=/gomodcache \
+                -e GOFLAGS=-mod=readonly -e GOPROXY=off -e GOTOOLCHAIN=local -e CGO_ENABLED=1 \
+                -e GOTMPDIR=/tmp -e HOME=/tmp -e MCPGO_STRESS=small -w /src "$image" \
+                go test -json -race -shuffle=on -count=1 -timeout=600s -p 2 ./... \
+                >> "$RUN/test.json" 2>> "$RUN/stderr.log"
+            ;;
+        doc) logged doc "$GO" doc "$@" ;;
+    esac
+}
+
+TESTS=false
+case "$OP" in test|stress|focus|all|race-image) TESTS=true ;; esac
+set +e
+(set -e; run_op "$@") > "$RUN/operation.log" 2>> "$RUN/stderr.log"
+rc=$?
+# Preserve Summarize's distinct NO_TESTS/TIMEOUT/OOM exits so callers can tell them apart.
+"$CHECKER" summarize -op "$OP" -race=false -mem 0 -artifacts "$RUN" -exit "$rc" -tests="$TESTS" > "$RUN/summary.log" 2>> "$RUN/stderr.log"
+summary_rc=$?
+set -e
+if [[ ! -s $RUN/summary.log ]]; then
+    printf 'check %s result=SETUP cannot summarize\nartifacts: %s/\n' "$OP" "$RUN" > "$RUN/summary.log"
+    summary_rc=2
+fi
+emit_summary
+exit "$summary_rc"

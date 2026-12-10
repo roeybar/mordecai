@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"no-tests","in":{"op":"test","memory":1152,"tests":true,"artifacts":"/check/runs/example","exit":0},"want":{"text":"check test race=0 result=NO_TESTS mem=1152m mem_peak=na\npackages run pass fail skip cached\n0 0 0 0 0 0\nartifacts: /check/runs/example/\n","result":"NO_TESTS","code":4},"err":null}

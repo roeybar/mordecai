@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "stdio-listen",
+  "in": {
+    "args": [
+      "--listen",
+      "127.0.0.1:0"
+    ]
+  },
+  "want": null,
+  "err": "type:*serve.UsageError"
+}

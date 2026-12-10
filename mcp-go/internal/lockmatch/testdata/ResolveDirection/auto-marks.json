@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto-marks",
+  "in": {
+    "request": {
+      "Auto": true,
+      "Dir": {
+        "From": "",
+        "To": ""
+      }
+    },
+    "langs": [
+      "en",
+      "he"
+    ],
+    "text": "\u05b0"
+  },
+  "want": {
+    "From": "he",
+    "To": "en"
+  },
+  "err": null
+}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"allow-empty-controls","in":{"value":"\t","limit":5,"allow_empty":true},"want":null,"err":"sentinel:wordset.ErrControl"}

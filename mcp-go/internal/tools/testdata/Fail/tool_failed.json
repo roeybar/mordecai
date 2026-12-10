@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "tool_failed",
+  "in": {
+    "code": "TOOL_FAILED"
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "TOOL_FAILED",
+        "status": 500
+      }
+    }
+  },
+  "err": null
+}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"blank-b","in":{"languages":["en","he"],"entries":[{"A":"Lumen","B":" "}]},"want":null,"err":"sentinel:wordset.ErrBlank"}

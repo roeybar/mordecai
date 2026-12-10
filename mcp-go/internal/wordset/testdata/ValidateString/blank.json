@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"blank","in":{"value":" ","limit":5,"allow_empty":false},"want":null,"err":"sentinel:wordset.ErrBlank"}

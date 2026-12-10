@@ -1,0 +1,26 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "health-method",
+  "in": {
+    "method": "POST",
+    "path": "/health",
+    "host": "127.0.0.1:8410",
+    "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/call\",\"params\":{\"name\":\"Lumen\",\"arguments\":{}}}",
+    "headers": {}
+  },
+  "want": {
+    "status": 405,
+    "headers": {
+      "Content-Type": "application/json",
+      "Allow": "GET"
+    },
+    "body": {
+      "error": {
+        "code": "METHOD_NOT_ALLOWED",
+        "status": 405
+      }
+    },
+    "calls": 0
+  },
+  "err": null
+}

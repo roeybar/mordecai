@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"number-leading-zero","in":{"type":"number","value":"01"},"want":{"text":"","nil":true},"err":"sentinel:pyjson.ErrUnsupported"}

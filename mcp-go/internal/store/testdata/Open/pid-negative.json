@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "pid-negative",
+  "in": {
+    "setup": [
+      {
+        "path": "mordecai-mcp.owner/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json",
+        "data": "{\"pid\":-3,\"token\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": false,
+    "files": {
+      "mordecai-mcp.owner/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json": "{\"pid\":-3,\"token\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}\n"
+    },
+    "dirs": [
+      "mordecai-mcp.owner",
+      "wordsets"
+    ]
+  },
+  "err": "sentinel:store.ErrFolderBusy"
+}

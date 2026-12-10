@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"bom-kept","in":{"name":"en.synthetic.txt","data":"\ufeffzorvak\n"},"want":{"list":{"Lang":"en","Category":"synthetic","Terms":["\ufeffzorvak"]},"ok":true},"err":null}

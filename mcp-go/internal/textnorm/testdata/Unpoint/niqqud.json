@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "niqqud",
+  "in": "\u05d2\u05b8\u05bc\u05e9\u05c1\u05d5\u05b9\u05e9\u05c1",
+  "want": "\u05d2\u05e9\u05d5\u05e9",
+  "err": null
+}

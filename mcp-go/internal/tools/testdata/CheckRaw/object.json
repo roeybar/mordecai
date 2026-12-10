@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "object",
+  "in": {
+    "raw": "{}"
+  },
+  "want": null,
+  "err": null
+}

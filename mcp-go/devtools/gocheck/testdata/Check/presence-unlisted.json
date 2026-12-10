@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"presence-unlisted","in":{"rule":"presence","landed":"K1","files":{"devtools/layers.txt":"","other/other.go":"package other\n"},"large":{}},"want":["other: presence: unlisted package"],"err":null}

@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "pending-is-not-a-frame",
+  "in": {
+    "body": "PRIVATE-7f3a"
+  },
+  "want": "",
+  "err": null
+}

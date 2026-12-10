@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"unknown","in":"GO_VERSION=1.26.10\nGO_IMAGE=golang:1.26.10-bookworm@sha256:23ce71337b726608afb1bc00986e630a05034a87a87ea1fc2cd1ae5cf33387eb\nGOTOOLCHAIN=local\nUNICODE_VERSION=15.0.0\nLINT=in-module devtools/gocheck (stdlib only)\nPLAYWRIGHT_IMAGE=x\n","want":null,"err":"type:errors.errorString"}

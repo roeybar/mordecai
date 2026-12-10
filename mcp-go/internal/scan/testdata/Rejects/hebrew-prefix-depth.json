@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"hebrew-prefix-depth","in":{"lists":[{"Lang":"he","Category":"synthetic","Terms":["\u05d6\u05e7\u05d6\u05e7","\u05d1\u05e7\u05d6\u05d1","\u05d6\u05e7"]}],"texts":["\u05d5\u05d5\u05d5\u05d5\u05d6\u05e7","\u05d5\u05d5\u05d5\u05d5\u05d5\u05d6\u05e7","\u05d6\u05e7"]},"want":[true,false,true],"err":null}

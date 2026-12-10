@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"invalid-en2el","in":{"name":"en2el","languages":["el","ru"]},"want":{"From":"","To":""},"err":"sentinel:wordset.ErrDirection"}

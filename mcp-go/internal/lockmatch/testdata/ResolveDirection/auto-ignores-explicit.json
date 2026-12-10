@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto-ignores-explicit",
+  "in": {
+    "request": {
+      "Auto": true,
+      "Dir": {
+        "From": "fr",
+        "To": "fr"
+      }
+    },
+    "langs": [
+      "en",
+      "he"
+    ],
+    "text": ""
+  },
+  "want": {
+    "From": "en",
+    "To": "he"
+  },
+  "err": null
+}

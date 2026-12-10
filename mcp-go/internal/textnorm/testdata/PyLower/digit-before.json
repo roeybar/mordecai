@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "digit-before",
+  "in": "1\u03a3",
+  "want": "1\u03c3",
+  "err": null
+}

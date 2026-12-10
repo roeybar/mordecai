@@ -1,0 +1,20 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "list-unknown-key",
+  "in": {
+    "name": "list-wordsets",
+    "raw": "{\"unknown\":\"PRIVATE-7f3a\"}",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "INVALID_ARGUMENTS",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"length","in":{"value":"Lumen","limit":4,"allow_empty":false},"want":null,"err":"sentinel:wordset.ErrLength"}

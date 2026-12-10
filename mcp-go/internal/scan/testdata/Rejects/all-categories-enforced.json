@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"all-categories-enforced","in":{"lists":[{"Lang":"en","Category":"custom-category","Terms":["zorvak"]}],"texts":["zorvak"]},"want":[true],"err":null}

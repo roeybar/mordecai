@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "content_rejected",
+  "in": {
+    "code": "CONTENT_REJECTED"
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "CONTENT_REJECTED",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

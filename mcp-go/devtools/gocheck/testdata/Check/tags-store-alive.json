@@ -1,0 +1,16 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "tags-store-alive",
+  "in": {
+    "rule": "buildtags",
+    "landed": "S",
+    "files": {
+      "devtools/layers.txt": "shell internal/store S\n",
+      "internal/store/alive_windows.go": "//go:build windows\n\npackage store\n",
+      "internal/store/alive_unix.go": "//go:build !windows\n\npackage store\n"
+    },
+    "large": {}
+  },
+  "want": [],
+  "err": null
+}

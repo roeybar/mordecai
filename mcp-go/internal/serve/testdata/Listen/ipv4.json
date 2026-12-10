@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "ipv4",
+  "in": {
+    "address": "127.0.0.1:0"
+  },
+  "want": {
+    "admitted": true,
+    "host": "127.0.0.1"
+  },
+  "err": null
+}

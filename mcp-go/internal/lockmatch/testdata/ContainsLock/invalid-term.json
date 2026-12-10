@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "invalid-term",
+  "in": {
+    "text": "a",
+    "term": "",
+    "lang": "en",
+    "invalid_field": "term"
+  },
+  "want": false,
+  "err": null,
+  "in_b64": "/w=="
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "maqaf",
+  "in": "\u05d0\u05be\u05d1",
+  "want": "\u05d0\u05be\u05d1",
+  "err": null
+}

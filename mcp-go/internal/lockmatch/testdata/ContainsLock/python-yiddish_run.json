@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-yiddish_run",
+  "in": {
+    "text": "\u05d5\u05f0\u05d0 \u05d0\u05d5\u05e8",
+    "term": "\u05f0\u05d0 \u05d0\u05d5\u05e8",
+    "lang": "he"
+  },
+  "want": true,
+  "err": null
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "el-ru",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0,
+    "input": {
+      "JobID": "J2",
+      "Languages": [
+        "el",
+        "ru"
+      ],
+      "Entries": [
+        {
+          "A": "\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba",
+          "B": "\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431"
+        }
+      ],
+      "ExpiresIn": 60
+    }
+  },
+  "want": {
+    "value": {
+      "ID": "ws_ac72368a586a18c19088393573ce0307",
+      "JobID": "J2",
+      "Languages": [
+        "el",
+        "ru"
+      ],
+      "CreatedAt": 1790000000,
+      "ExpiresAt": 1790000060,
+      "Pairs": [
+        {
+          "A": "\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba",
+          "B": "\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431"
+        }
+      ]
+    },
+    "files": {
+      "wordsets/ws_ac72368a586a18c19088393573ce0307.json": "{\"format\":\"mordecai-wordset/1\",\"wordset_id\":\"ws_ac72368a586a18c19088393573ce0307\",\"job_id\":\"J2\",\"languages\":[\"el\",\"ru\"],\"created_at\":1790000000,\"expires_at\":1790000060,\"entries\":[[\"\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba\",\"\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431\"]]}\n"
+    },
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

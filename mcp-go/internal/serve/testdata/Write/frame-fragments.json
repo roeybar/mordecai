@@ -1,0 +1,19 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "frame-fragments",
+  "in": {
+    "target": "frame",
+    "chunks": [
+      " {\"resul",
+      "t\":{\"ok\":true}} \n",
+      "{\"result\":{} }"
+    ]
+  },
+  "want": {
+    "n": 39,
+    "output": " {\"result\":{\"ok\":true}} \n",
+    "drops": 0,
+    "pending": "{\"result\":{} }"
+  },
+  "err": null
+}

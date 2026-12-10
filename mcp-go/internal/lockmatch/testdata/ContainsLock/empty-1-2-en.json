@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty-1-2-en",
+  "in": {
+    "text": "unrelated",
+    "term": " ",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

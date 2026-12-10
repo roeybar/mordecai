@@ -1,0 +1,14 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "he",
+  "in": "he",
+  "want": {
+    "code": "he",
+    "fold": 0,
+    "letters": "\u05d5\u05d4\u05d1\u05db\u05dc\u05de\u05e9",
+    "max_depth": 4,
+    "min_first_run": 2,
+    "has_letter": true
+  },
+  "err": null
+}

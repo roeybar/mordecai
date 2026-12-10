@@ -1,0 +1,18 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty-list",
+  "in": {
+    "name": "list-wordsets",
+    "raw": "null",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": false,
+    "body": {
+      "wordsets": [],
+      "truncated": false
+    }
+  },
+  "err": null
+}

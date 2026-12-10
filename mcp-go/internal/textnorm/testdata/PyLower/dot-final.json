@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "dot-final",
+  "in": "A\u03a3.",
+  "want": "a\u03c2.",
+  "err": null
+}

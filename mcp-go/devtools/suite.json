@@ -1,0 +1,24 @@
+{
+  "tiers": {
+    "small": {
+      "packages": ["./internal/textnorm", "./internal/lockmatch", "./internal/pyjson", "./internal/wordset", "./internal/rules", "./internal/work", "./internal/scan", "./vectors"],
+      "timeout_s": 240
+    },
+    "medium": {
+      "packages": ["./internal/store", "./internal/tools", "./internal/serve", "./cmd/mordecai-mcp", "./devtools/gocheck"],
+      "timeout_s": 240
+    },
+    "stress": {"timeout_s": 480, "environment": "MCPGO_STRESS", "sizes": ["small", "full"], "run": "Stress|Concurrent"},
+    "large": {"operations": ["check e2e", "check race-image"]}
+  },
+  "configs": ["windows/amd64 native", "linux/amd64 race image"],
+  "fuzz": [
+    {"package": "./internal/lockmatch", "target": "FuzzSelfMatch"},
+    {"package": "./internal/lockmatch", "target": "FuzzContainsLockReference"},
+    {"package": "./internal/textnorm", "target": "FuzzNFCDifferential"},
+    {"package": "./internal/textnorm", "target": "FuzzPyLower"},
+    {"package": "./internal/pyjson", "target": "FuzzCanonicalString"},
+    {"package": "./internal/tools", "target": "FuzzCheckRaw"}
+  ],
+  "fixtures": ["vectors/testdata/reference"]
+}

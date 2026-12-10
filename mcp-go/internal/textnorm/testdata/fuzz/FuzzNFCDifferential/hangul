@@ -1,0 +1,2 @@
+go test fuzz v1
+string("\u1100\u1161\u11a8")

@@ -1,0 +1,28 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "unknown-id",
+  "in": {
+    "name": "translate",
+    "raw": "{\"text\":\"zorvak\",\"wordset_id\":\"ws_00000000000000000000000000000000\"}",
+    "setup": [],
+    "lists": [
+      {
+        "Lang": "en",
+        "Category": "synthetic",
+        "Lines": [
+          "zorvak"
+        ]
+      }
+    ]
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "WORDSET_UNAVAILABLE",
+        "status": 404
+      }
+    }
+  },
+  "err": null
+}

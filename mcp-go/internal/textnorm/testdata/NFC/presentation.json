@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "presentation",
+  "in": "\ufb2c",
+  "want": "\u05e9\u05bc\u05c1",
+  "err": null
+}

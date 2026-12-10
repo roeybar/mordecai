@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "supplementary-starter-acute",
+  "in": "\ud800\udc41\u0301",
+  "want": "\ud800\udc41\u0301",
+  "err": null
+}

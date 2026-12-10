@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "scalar-bool",
+  "in": {
+    "target": "frame",
+    "chunks": [
+      "true\n"
+    ]
+  },
+  "want": {
+    "n": 5,
+    "output": "",
+    "drops": 1,
+    "pending": ""
+  },
+  "err": null
+}

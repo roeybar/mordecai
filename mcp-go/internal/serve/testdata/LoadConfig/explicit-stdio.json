@@ -1,0 +1,27 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "explicit-stdio",
+  "in": {
+    "args": [
+      "--transport",
+      "stdio",
+      "--content-filter",
+      "off",
+      "--data-dir",
+      "Lumen"
+    ],
+    "key": "valid"
+  },
+  "want": {
+    "transport": "stdio",
+    "data_dir": "Lumen",
+    "listen": "127.0.0.1:8410",
+    "content_filter": false,
+    "show_version": false,
+    "help": false,
+    "key_matches": true,
+    "key_length": 0,
+    "env_reads": []
+  },
+  "err": null
+}

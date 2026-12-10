@@ -1,0 +1,66 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "empty-translation",
+  "in": {
+    "source": "Light probe Light",
+    "translation": "",
+    "locks": [
+      {
+        "Source": {
+          "Lang": "en",
+          "Term": "Light"
+        },
+        "Target": {
+          "Lang": "he",
+          "Term": "\u05d0\u05d5\u05e8"
+        }
+      },
+      {
+        "Source": {
+          "Lang": "en",
+          "Term": "Light probe"
+        },
+        "Target": {
+          "Lang": "he",
+          "Term": "\u05d2\u05e9\u05d5\u05e9 \u05d0\u05d5\u05e8"
+        }
+      },
+      {
+        "Source": {
+          "Lang": "en",
+          "Term": "Absent"
+        },
+        "Target": {
+          "Lang": "he",
+          "Term": "\u05d7\u05e1\u05e8"
+        }
+      }
+    ]
+  },
+  "want": {
+    "entries": [
+      {
+        "index": 0,
+        "source_present": true,
+        "status": "missing"
+      },
+      {
+        "index": 1,
+        "source_present": true,
+        "status": "missing"
+      },
+      {
+        "index": 2,
+        "source_present": false,
+        "status": "missing"
+      }
+    ],
+    "landed": 0,
+    "missing": 3,
+    "applicable_missing": [
+      0,
+      1
+    ]
+  },
+  "err": null
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "unknown",
+  "in": {
+    "method": "tools/call",
+    "request": "call",
+    "name": "PRIVATE-7f3a"
+  },
+  "want": {
+    "called": false,
+    "result": {
+      "is_error": true,
+      "body": {
+        "error": {
+          "code": "UNKNOWN_TOOL",
+          "status": 404
+        }
+      }
+    }
+  },
+  "err": null
+}

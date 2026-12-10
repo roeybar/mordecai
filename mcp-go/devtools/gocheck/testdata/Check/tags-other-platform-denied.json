@@ -1,0 +1,31 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "tags-other-platform-denied",
+  "in": {
+    "rule": "buildtags",
+    "landed": "S",
+    "files": {
+      "devtools/layers.txt": "shell internal/store S\nshell internal/other S\n",
+      "internal/other/alive_windows.go": "//go:build windows\n\npackage other\n",
+      "internal/other/alive_unix.go": "//go:build !windows\n\npackage other\n",
+      "internal/store/alive_windows_test.go": "//go:build windows\n\npackage store\n",
+      "internal/store/alive_unix_test.go": "//go:build !windows\n\npackage store\n",
+      "internal/store/other.go": "//go:build windows\n\npackage store\n",
+      "internal/store/other_windows.go": "package store\n",
+      "internal/store/other_unix.go": "//go:build !windows\n\npackage store\n"
+    },
+    "large": {}
+  },
+  "want": [
+    "internal/other/alive_unix.go: buildtags: unapproved build tag",
+    "internal/other/alive_windows.go: buildtags: platform file suffix",
+    "internal/other/alive_windows.go: buildtags: unapproved build tag",
+    "internal/store/alive_unix_test.go: buildtags: unapproved build tag",
+    "internal/store/alive_windows_test.go: buildtags: platform file suffix",
+    "internal/store/alive_windows_test.go: buildtags: unapproved build tag",
+    "internal/store/other.go: buildtags: unapproved build tag",
+    "internal/store/other_unix.go: buildtags: unapproved build tag",
+    "internal/store/other_windows.go: buildtags: platform file suffix"
+  ],
+  "err": null
+}

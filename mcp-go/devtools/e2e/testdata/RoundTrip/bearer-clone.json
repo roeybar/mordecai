@@ -1,0 +1,10 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "bearer-clone",
+  "in": {},
+  "want": {
+    "status": 204,
+    "request_unchanged": true
+  },
+  "err": null
+}

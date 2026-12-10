@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"empty-skipped","in":{"name":"en.synthetic.txt","data":""},"want":{"list":{"Lang":"","Category":"","Terms":null},"ok":false},"err":null}

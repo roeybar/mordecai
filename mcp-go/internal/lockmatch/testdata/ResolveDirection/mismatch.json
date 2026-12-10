@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "mismatch",
+  "in": {
+    "request": {
+      "Auto": false,
+      "Dir": {
+        "From": "fr",
+        "To": "en"
+      }
+    },
+    "langs": [
+      "en",
+      "he"
+    ],
+    "text": "\u05d2\u05e9\u05d5\u05e9"
+  },
+  "want": {
+    "From": "",
+    "To": ""
+  },
+  "err": "sentinel:lockmatch.ErrDirectionMismatch"
+}

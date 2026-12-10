@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"nil-lists","in":{"lists":null,"texts":["zorvak","\u05d6\u05e7\u05d6\u05e7","\u03b6\u03bf\u03c1\u03b2\u03ac\u03ba",""]},"want":[false,false,false,false],"err":null}

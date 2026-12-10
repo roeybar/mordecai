@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "python-maqaf",
+  "in": {
+    "text": "\u05d0\u05be\u05d1",
+    "term": "\u05d0\u05d1",
+    "lang": "he"
+  },
+  "want": false,
+  "err": null
+}

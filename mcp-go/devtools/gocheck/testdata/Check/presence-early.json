@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"presence-early","in":{"rule":"presence","landed":"K1","files":{"devtools/layers.txt":"shell internal/io K2\n","internal/io/io.go":"package io\n"},"large":{}},"want":["internal/io: presence: package exists before K2"],"err":null}

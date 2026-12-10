@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "paired",
+  "in": {
+    "raw": "{\"x\":\"\\ud83d\\ude00\"}"
+  },
+  "want": null,
+  "err": null
+}

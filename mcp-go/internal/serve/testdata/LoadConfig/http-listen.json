@@ -1,0 +1,29 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "http-listen",
+  "in": {
+    "args": [
+      "--transport",
+      "http",
+      "--listen",
+      "localhost:0",
+      "--content-filter",
+      "off"
+    ],
+    "key": "valid"
+  },
+  "want": {
+    "transport": "http",
+    "data_dir": "",
+    "listen": "localhost:0",
+    "content_filter": false,
+    "show_version": false,
+    "help": false,
+    "key_matches": true,
+    "key_length": 32,
+    "env_reads": [
+      "MORDECAI_HTTP_KEY"
+    ]
+  },
+  "err": null
+}

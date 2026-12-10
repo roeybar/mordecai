@@ -1,0 +1,12 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "localhost",
+  "in": {
+    "address": "localhost:0"
+  },
+  "want": {
+    "admitted": true,
+    "host": "127.0.0.1"
+  },
+  "err": null
+}

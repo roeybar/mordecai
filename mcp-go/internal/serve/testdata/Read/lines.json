@@ -1,0 +1,13 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "lines",
+  "in": {
+    "body": "{\"id\":1}\n{\"id\":2}\r\n",
+    "length": 1
+  },
+  "want": {
+    "output": "{\"id\":1}\n{\"id\":2}\r\n",
+    "remaining": ""
+  },
+  "err": null
+}

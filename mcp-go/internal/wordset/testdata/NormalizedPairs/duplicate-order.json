@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"duplicate-order","in":{"languages":["en","he"],"entries":[{"A":"Lumen","B":"\u05d6\u05e7\u05d6\u05e7"},{"A":"LUMEN","B":"\u05d6\u05e7\u05d6\u05e7"}]},"want":null,"err":"sentinel:wordset.ErrDuplicateEnglish"}

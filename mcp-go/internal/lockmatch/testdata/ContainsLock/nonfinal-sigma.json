@@ -1,0 +1,11 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "nonfinal-sigma",
+  "in": {
+    "text": "\u039b\u039f\u03a3\u0391",
+    "term": "\u039b\u039f\u03a3",
+    "lang": "en"
+  },
+  "want": false,
+  "err": null
+}

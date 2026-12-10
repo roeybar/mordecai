@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"en2he","in":{"name":"en2he","languages":["en","he"]},"want":{"From":"en","To":"he"},"err":null}

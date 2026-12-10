@@ -1,0 +1,23 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "auto-forward",
+  "in": {
+    "request": {
+      "Auto": true,
+      "Dir": {
+        "From": "",
+        "To": ""
+      }
+    },
+    "langs": [
+      "en",
+      "he"
+    ],
+    "text": "Light"
+  },
+  "want": {
+    "From": "en",
+    "To": "he"
+  },
+  "err": null
+}

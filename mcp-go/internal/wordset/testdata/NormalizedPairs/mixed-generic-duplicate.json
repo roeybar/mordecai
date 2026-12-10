@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"mixed-generic-duplicate","in":{"languages":["en","ru"],"entries":[{"A":"Lumen","B":"\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431"},{"A":"Zorvak","B":"\u043b\u044e\u043c\u0435\u043d\u043f\u0440\u043e\u0431"}]},"want":null,"err":"sentinel:wordset.ErrDuplicateTerm"}

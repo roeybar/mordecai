@@ -1,0 +1,17 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "frame-drop",
+  "in": {
+    "target": "frame",
+    "chunks": [
+      "PRIVATE-7f3a\n{\"result\":{}}\n"
+    ]
+  },
+  "want": {
+    "n": 27,
+    "output": "{\"result\":{}}\n",
+    "drops": 1,
+    "pending": ""
+  },
+  "err": null
+}

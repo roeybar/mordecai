@@ -1,0 +1,7 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "spaces",
+  "in": "\u001c \u00a0",
+  "want": true,
+  "err": null
+}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"exact-phrase-spacing","in":{"lists":[{"Lang":"en","Category":"synthetic","Terms":["zorvak","blint quor","x.y"]}],"texts":["blint quor","blint  quor","blint\tquor","blint\u00a0quor"]},"want":[true,false,false,false],"err":null}

@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"ascii-pass","in":{"rule":"ascii","landed":"K1","files":{"testdata/x.json":"{\"x\":\"\\u05d0\"}","testdata/blob.txt":"\u05d0","a.go":"package a\n"},"large":{}},"want":[],"err":null}

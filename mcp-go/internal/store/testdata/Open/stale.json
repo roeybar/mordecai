@@ -1,0 +1,25 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "stale",
+  "in": {
+    "setup": [
+      {
+        "path": "mordecai-mcp.owner/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.json",
+        "data": "{\"pid\":9001,\"token\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}\n"
+      }
+    ],
+    "alive": [],
+    "seed": 0
+  },
+  "want": {
+    "value": true,
+    "files": {
+      "mordecai-mcp.owner/ac72368a586a18c19088393573ce0307.json": "{\"pid\":1,\"token\":\"ac72368a586a18c19088393573ce0307\"}\n"
+    },
+    "dirs": [
+      "mordecai-mcp.owner",
+      "wordsets"
+    ]
+  },
+  "err": null
+}

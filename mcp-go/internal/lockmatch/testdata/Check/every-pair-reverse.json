@@ -1,0 +1,63 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "every-pair-reverse",
+  "in": {
+    "source": "\u05d2\u05e9\u05d5\u05e9 \u05d0\u05d5\u05e8",
+    "translation": "LIGHT PROBE",
+    "locks": [
+      {
+        "Source": {
+          "Lang": "he",
+          "Term": "\u05d0\u05d5\u05e8"
+        },
+        "Target": {
+          "Lang": "en",
+          "Term": "Light"
+        }
+      },
+      {
+        "Source": {
+          "Lang": "he",
+          "Term": "\u05d2\u05e9\u05d5\u05e9 \u05d0\u05d5\u05e8"
+        },
+        "Target": {
+          "Lang": "en",
+          "Term": "Light probe"
+        }
+      },
+      {
+        "Source": {
+          "Lang": "he",
+          "Term": "\u05d7\u05e1\u05e8"
+        },
+        "Target": {
+          "Lang": "en",
+          "Term": "Absent"
+        }
+      }
+    ]
+  },
+  "want": {
+    "entries": [
+      {
+        "index": 0,
+        "source_present": true,
+        "status": "landed"
+      },
+      {
+        "index": 1,
+        "source_present": true,
+        "status": "landed"
+      },
+      {
+        "index": 2,
+        "source_present": false,
+        "status": "missing"
+      }
+    ],
+    "landed": 2,
+    "missing": 1,
+    "applicable_missing": []
+  },
+  "err": null
+}

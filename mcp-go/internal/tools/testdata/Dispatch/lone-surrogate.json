@@ -1,0 +1,20 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "lone-surrogate",
+  "in": {
+    "name": "make-wordset",
+    "raw": "{\"job_id\":\"PRIVATE-7f3a\\ud800\",\"entries\":[]}",
+    "setup": [],
+    "lists": []
+  },
+  "want": {
+    "is_error": true,
+    "body": {
+      "error": {
+        "code": "INVALID_ARGUMENTS",
+        "status": 422
+      }
+    }
+  },
+  "err": null
+}

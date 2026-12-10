@@ -1,0 +1,14 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "en",
+  "in": "en",
+  "want": {
+    "code": "en",
+    "fold": 1,
+    "letters": "",
+    "max_depth": 0,
+    "min_first_run": 0,
+    "has_letter": false
+  },
+  "err": null
+}

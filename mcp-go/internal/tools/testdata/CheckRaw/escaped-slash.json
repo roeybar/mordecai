@@ -1,0 +1,9 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "escaped-slash",
+  "in": {
+    "raw": "{\"x\":\"\\\\ud800\"}"
+  },
+  "want": null,
+  "err": null
+}

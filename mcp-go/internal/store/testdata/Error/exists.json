@@ -1,0 +1,18 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "exists",
+  "in": {
+    "setup": [],
+    "alive": [],
+    "seed": 0,
+    "text": "store: wordset id already exists"
+  },
+  "want": {
+    "value": "store: wordset id already exists",
+    "files": {},
+    "dirs": [
+      "wordsets"
+    ]
+  },
+  "err": null
+}

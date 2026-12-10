@@ -1,0 +1,5 @@
+* text=auto eol=lf
+internal/rules/text/** -text
+internal/scan/floor/** -text
+**/testdata/** -text
+*.ps1 text eol=lf

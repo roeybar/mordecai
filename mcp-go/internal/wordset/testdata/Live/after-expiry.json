@@ -1,0 +1,1 @@
+{"schema":"mordecai-case/1","name":"after-expiry","in":{"wordset":{"ID":"ws_00000000000000000000000000000000","JobID":"J1","Languages":["en","he"],"CreatedAt":1790000000,"ExpiresAt":1790086400,"Pairs":[{"A":"Lumen","B":"\u05d6\u05e7\u05d6\u05e7"}]},"now":1790086401},"want":false,"err":null}

@@ -1,0 +1,10 @@
+{
+  "schema": "mordecai-case/1",
+  "name": "fr",
+  "in": {
+    "lang": "fr",
+    "value": "\u0130x"
+  },
+  "want": "\u0130x",
+  "err": null
+}
