@@ -81,7 +81,7 @@ test('refusal copy: hosted texts for the hosted provider, generic sentences else
     { status: 429, json: { error: 'demo_limit', attempts: 3 } },
   ]);
   await ready(page);
-  await chip(page, 'hair-eyebrow-storm-boat').click();
+  await chip(page, 'sarah-sang-happy-song').click();
   await go(page);
   await expect(page.locator('#error-text')).toHaveText(LIMIT);
   await expect.poll(() => dotParts(page.locator('#error-code'))).toEqual(['HTTP 429', 'demo_limit']);

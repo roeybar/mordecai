@@ -47,15 +47,15 @@ Open http://localhost:8080, click an example sentence, then "Translate". No API 
 
 ## Joint versus sequential disambiguation
 
-Hebrew written without vowel points leaves most vowels unmarked, so one spelling can stand for several different words. The seed item of `api/tests/goldens/homograph_he.json` is a short sentence where the same letters appear as "hair" and as "storm", next to "eyebrow":
+Hebrew written without vowel points leaves most vowels unmarked, so one spelling can stand for several different words. The seed item of `api/tests/goldens/homograph_he.json` is the sentence "Sarah sang a happy song", where the same letters stand first for the name "Sarah" and then for "sang":
 
-<p dir="rtl">הייתה לי שערה בגבה בזמן שהייתה שערה שטילטלה בסירה</p>
+<p dir="rtl">שרה שרה שיר שמח</p>
 
-The gold readings for the three homographs, in order, are:
+The gold readings for the two occurrences, in order, differ only in the dot on the first letter:
 
-<p dir="rtl">שַׂעֲרָה / גַּבָּה / סְעָרָה</p>
+<p dir="rtl">שָׂרָה / שָׁרָה</p>
 
-A sequential reader commits to each sense as it meets it and can be locally consistent but globally wrong. Solving the whole sentence at once avoids that: on the demo frames the toy solver picks all three gold readings, while the sequential baseline (`greedy` in the code) reads the second occurrence of the repeated spelling as "hair" again. `api/tests/test_sense_solver.py` checks both picks on every test run. The design notes are in [docs/homograph-torture-design.md](docs/homograph-torture-design.md) and [docs/global-sense-solver-spec.md](docs/global-sense-solver-spec.md).
+A sequential reader commits to each sense as it meets it and can be locally consistent but globally wrong. Solving the whole sentence at once avoids that: on the demo frames the toy solver picks both gold readings, while the sequential baseline (`greedy` in the code) gives both occurrences the same reading and reads the second as "Sarah" again. No native speaker has reviewed this example. `api/tests/test_sense_solver.py` checks both picks on every test run. The design notes are in [docs/homograph-torture-design.md](docs/homograph-torture-design.md) and [docs/global-sense-solver-spec.md](docs/global-sense-solver-spec.md).
 
 ## Architecture
 
@@ -74,7 +74,7 @@ A frame is a nested JSON document with a canonical key: a hash over its semantic
 
 ## What the demo shows
 
-The output line is a word-by-word gloss built from the demo frames, not a translation. Under the output, "How each word was read" lists each word that has candidates in the frame store, with the solver's pick, the sequential baseline (the first candidate) marked "differs" or "same", and all candidates. The demo frames (`api/mordecai/demo_data/demo_frames.json`) were hand-made for the three example sentences; their types, priors and slot bindings were hand-set for those sentences, so the demo shows the mechanism and is not an accuracy result. The solver is a toy: each slot binds the nearest word on one side, skipping function words, and an exact dynamic program picks the best assignment. Hebrew readings not taken from the goldens are hand-made and not reviewed by a speaker.
+The output line is a word-by-word gloss built from the demo frames, not a translation. Under the output, "How each word was read" lists each word that has candidates in the frame store, with the solver's pick, the sequential baseline (the first candidate) marked "differs" or "same", and all candidates. The demo frames (`api/mordecai/demo_data/demo_frames.json`) were hand-made for the three example sentences; their types, priors and slot bindings were hand-set for those sentences, so the demo shows the mechanism and is not an accuracy result. The solver is a toy: each slot binds the nearest word on one side, skipping function words, and an exact dynamic program picks the best assignment. Apart from two readings taken from the reviewed golden item, the Hebrew readings in the demo frames are hand-made and not reviewed by a speaker.
 
 ## Configuration
 

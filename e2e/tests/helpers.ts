@@ -30,7 +30,7 @@ export const dotParts = (loc: Locator) =>
   });
 export const SCORE_NOTE = '(slot matches minus unmet required slots, between neighbouring words that both have readings; not an accuracy measure)';
 
-export const EXPECTED = 'was to me hair in-eyebrow while that-was storm that-rocked in-boat';
+export const EXPECTED = 'Sarah sang song happy';
 export const MW_TEXT = '\u05d4\u05d5\u05d0 \u05e9\u05dd \u05dc\u05d1 \u05e9\u05d4\u05d3\u05dc\u05ea \u05e4\u05ea\u05d5\u05d7\u05d4';
 export const MW_EXPECTED = 'he took notice that-the-door open';
 export const BARK_EXPECTED =

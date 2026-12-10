@@ -14,8 +14,8 @@ SERVER_KEY = "server-key-" + "H0st3dK3" * 3
 TRUSTED = "172.30.47.0/24"
 CHARGER_PHONE = "I forgot my phone charger at home."
 CHARGER_RIFLE = "Press the rounds from the charger into the rifle magazine."
-SEED ="הייתה לי שערה בגבה בזמן שהייתה שערה שטילטלה בסירה"
-SEED_EXPECTED = "was to me hair in-eyebrow while that-was storm that-rocked in-boat"
+SEED = "שרה שרה שיר שמח"
+SEED_EXPECTED = "Sarah sang song happy"
 
 
 @pytest.fixture

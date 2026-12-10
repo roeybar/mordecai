@@ -1,19 +1,20 @@
 {
-  "_note": "Homograph TORTURE test - bare Hebrew (ktiv haser) engineered as a constraint-satisfaction puzzle: each homograph has multiple readings, and only ONE global assignment makes the whole passage coherent. GREEDY left-to-right reading commits a sense early and fails; only SYSTEMATIC solving (enumerate every reading-set from the lexicon, then pick the globally-consistent assignment) wins. Gold readings come from a native-speaker reviewer (ground truth). he->en + niqqud. See docs/homograph-torture-design.md.",
+  "_note": "Homograph TORTURE test - bare Hebrew (ktiv haser) engineered as a constraint-satisfaction puzzle: each homograph has multiple readings, and only ONE global assignment makes the whole passage coherent. GREEDY left-to-right reading commits a sense early and fails; only SYSTEMATIC solving (enumerate every reading-set from the lexicon, then pick the globally-consistent assignment) wins. The gold readings of barber-minister-storm-sun-wrath come from a native-speaker reviewer (ground truth); the seed item sarah-sang-happy-song is not reviewed by a speaker. he->en + niqqud. See docs/homograph-torture-design.md.",
   "items": [
     {
-      "id": "hair-eyebrow-storm-boat",
-      "he": "הייתה לי שערה בגבה בזמן שהייתה שערה שטילטלה בסירה",
-      "gold_en": "I had a hair in my eyebrow, while a storm was rocking the boat.",
-      "gold_niqqud": "הָיְתָה לִי שַׂעֲרָה בְּגַבָּה בִּזְמַן שֶׁהָיְתָה סְעָרָה שֶׁטִּלְטְלָה בַּסִּירָה",
+      "id": "sarah-sang-happy-song",
+      "he": "שרה שרה שיר שמח",
+      "gold_en": "Sarah sang a happy song.",
+      "gold_niqqud": "שָׂרָה שָׁרָה שִׁיר שָׂמֵחַ",
       "homographs": [
-        {"bare": "שערה", "occ": 1, "reading": "שַׂעֲרָה", "sense": "a hair"},
-        {"bare": "גבה", "occ": 1, "reading": "גַּבָּה", "sense": "eyebrow"},
-        {"bare": "שערה", "occ": 2, "reading": "סְעָרָה", "sense": "a storm"}
+        {"bare": "שרה", "occ": 1, "reading": "שָׂרָה", "sense": "Sarah (a name)"},
+        {"bare": "שרה", "occ": 2, "reading": "שָׁרָה", "sense": "sang"}
       ],
-      "facts": ["first שערה = a hair", "גבה = eyebrow (not back/height)",
-                "second שערה = a storm", "the storm - not a hair - rocks the boat"],
-      "note": "reviewer gold."
+      "facts": ["first שרה = Sarah, the name (the same pointed form is also minister (f.))",
+                "second שרה = sang (3rd person feminine singular past)",
+                "unpointed the two are the same letters; only the shin/sin dot differs",
+                "שמח = happy, describing the song"],
+      "note": "not reviewed by a native speaker."
     },
     {
       "id": "barber-minister-storm-sun-wrath",
@@ -40,7 +41,7 @@
         "ספר resolves to FIVE different words: told / barber / counted / books / frontier",
         "שר = minister the first time, sang the second",
         "חמה = the sun (it set) the first time, wrath (it burned) the second",
-        "the same passage has סערה=storm AND שערה=hair (the prior item's trap, embedded)",
+        "the same passage has סערה=storm AND שערה=hair",
         "בקר = cattle (sung about), not morning",
         "every assignment is forced ONLY by the whole passage - a book can't 'tell', wrath can't 'set', a hair can't be sung about"
       ],

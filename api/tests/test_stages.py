@@ -7,7 +7,7 @@ from .conftest import SEED, SEED_EXPECTED
 def test_orchestrator_demo_output(demo):
     res = translate(SEED, src_lang="he", tgt_lang="en", provider=providers.get("demo"), store=demo)
     assert res.text == SEED_EXPECTED
-    assert res.verdict.ok and res.resolution.score == 3
+    assert res.verdict.ok and res.resolution.score == 2
     assert res.rendered.provider == "demo"
 
 

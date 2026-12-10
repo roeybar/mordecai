@@ -13,13 +13,12 @@ test.use({
   launchOptions: { args: ['--host-resolver-rules=MAP localhost ' + BASE.hostname] },
 });
 
-const STORM = '\u05e1\u05b0\u05e2\u05b8\u05e8\u05b8\u05d4';
-const EYEBROW = '\u05d2\u05b7\u05bc\u05d1\u05b8\u05bc\u05d4';
-const HAIR = '\u05e9\u05b7\u05c2\u05e2\u05b2\u05e8\u05b8\u05d4';
-const SHAARA = '\u05e9\u05e2\u05e8\u05d4';
+const SANG = '\u05e9\u05b8\u05c1\u05e8\u05b8\u05d4';
+const SARAH = '\u05e9\u05b8\u05c2\u05e8\u05b8\u05d4';
+const SARA_BARE = '\u05e9\u05e8\u05d4';
 const KEY_A = 'placeholder-key-A-000000';
 const KEY_B = 'placeholder-key-B-000000';
-const SEED = 'hair-eyebrow-storm-boat';
+const SEED = 'sarah-sang-happy-song';
 const TIP = 'mordecai is designed to help small, fast models translate words with several meanings correctly.';
 const INFO_NAME = 'What mordecai is designed for';
 const DISCLAIMER = 'This is a demo of mordecai, an unfinished research prototype, running on an example frame set. It is not the full mordecai.';
@@ -85,11 +84,11 @@ test('demo example resolves with the toy solver in the merged readings list', as
   await expect(page.locator('#output')).toHaveText(EXPECTED);
   await expect(page.locator('#notice')).toContainText('Demo provider');
   await expect(page.locator('#notice')).toContainText('(source: VERIFIED, target: VERIFIED)');
-  await expect(page.locator('#readings')).toContainText(STORM);
-  await expect(page.locator('#readings')).toContainText(EYEBROW);
-  const differing = page.locator('li.reading.differs [data-row="baseline"]', { hasText: HAIR }).first();
-  await expect(differing).toContainText(HAIR);
-  await expect(differing).toContainText('differs');
+  const differing = page.locator('li.reading.differs');
+  await expect(differing).toHaveCount(1);
+  await expect(differing.locator('[data-row="solver"]')).toContainText(SANG);
+  await expect(differing.locator('[data-row="baseline"]')).toContainText(SARAH);
+  await expect(differing.locator('[data-row="baseline"]')).toContainText('differs');
   const withOptions = page.locator('li.reading').filter({ has: page.locator('[data-row="options"]') });
   expect(await withOptions.count()).toBeGreaterThan(0);
   const picked = await withOptions.evaluateAll((lis) => lis.map((li) => li.querySelectorAll('.cand.picked').length));
@@ -98,10 +97,10 @@ test('demo example resolves with the toy solver in the merged readings list', as
   expect(sl).toHaveLength(4);
   expect(sl[0]).toMatch(/^\d+ words with candidates$/);
   expect(sl[1]).toMatch(/^baseline differs on [1-9]\d*$/);
-  expect(sl[2]).toBe('toy solver score 3 ' + SCORE_NOTE);
+  expect(sl[2]).toBe('toy solver score 2 ' + SCORE_NOTE);
   expect(sl[3]).toMatch(/^\d+ option pairs scored between neighbouring words \(a word without candidates counts as one option\)$/);
   expect(await page.locator('#solver-line').textContent()).toMatch(
-    /^\d+ words with candidates {2}baseline differs on [1-9]\d* {2}toy solver score 3 \(slot matches minus unmet required slots, between neighbouring words that both have readings; not an accuracy measure\) {2}\d+ option pairs scored between neighbouring words \(a word without candidates counts as one option\)$/);
+    /^\d+ words with candidates {2}baseline differs on [1-9]\d* {2}toy solver score 2 \(slot matches minus unmet required slots, between neighbouring words that both have readings; not an accuracy measure\) {2}\d+ option pairs scored between neighbouring words \(a word without candidates counts as one option\)$/);
   await expect(page.locator('#solver-line svg.ico-dot')).toHaveCount(3);
   await expect(page.locator('#history-count')).toHaveText('1');
   expect(errors).toEqual([]);
@@ -460,7 +459,7 @@ test('the vowel-mark toggle follows the target language: Arabic tashkeel, exact 
   await go(page);
   await expect(out).toHaveText(EXPECTED);
   await expect(toggle).toBeHidden();
-  await expect(page.locator('#readings')).toContainText(STORM);
+  await expect(page.locator('#readings')).toContainText(SANG);
 });
 
 test('an English target shows no vowel-mark toggle', async ({ page }) => {
@@ -730,7 +729,7 @@ test('swap, history, theme, home and About', async ({ page }) => {
   await expect(page.locator('#about-keyed')).toHaveText('anthropic, xai, gemini, openai');
   await expect(page.locator('#about-keyed-row')).toHaveText('anthropic, xai, gemini, openai: your own key, sent with each request only, never stored or logged. Two content classifier calls on your key check the text and then its translation.');
   await expect(page.locator('#about')).toContainText('never stored or logged');
-  await expect(page.locator('#about')).toContainText(SHAARA);
+  await expect(page.locator('#about')).toContainText(SARA_BARE);
   await page.click('#about [data-close]');
   await expect(page.locator('#about')).toBeHidden();
 });

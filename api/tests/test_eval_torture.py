@@ -6,15 +6,15 @@ def test_deterministic_clean(demo):
     assert ev.deterministic(demo, out=lines.append) == 0
     text = "\n".join(lines)
     assert "torture: clean" in text
-    assert "-> solver 3/3, greedy 2/3, coverage gaps 0" in text
+    assert "-> solver 2/2, greedy 1/2, coverage gaps 0" in text
     assert "judged suites, no deterministic check in this toolkit" in text
-    assert "summary: 17 homographs, solver 5, greedy 4, coverage gaps 12, failures 0" in text
+    assert "summary: 16 homographs, solver 4, greedy 3, coverage gaps 12, failures 0" in text
     assert "mega-page" not in text
 
 
 def test_no_mined_item():
     ids = [i["id"] for i in ev.load("homograph_he.json")["items"]]
-    assert ids == ["hair-eyebrow-storm-boat", "barber-minister-storm-sun-wrath"]
+    assert ids == ["sarah-sang-happy-song", "barber-minister-storm-sun-wrath"]
     for name in ("homograph_he.json", "torture_he.json", "torture_ar.json"):
         raw = (ev.GOLDENS / name).read_text(encoding="utf-8")
         assert '"mined"' not in raw and "_build" not in raw
@@ -22,8 +22,8 @@ def test_no_mined_item():
 
 def test_check_item_seed(demo):
     rows = ev.check_item(demo, ev.load("homograph_he.json")["items"][0])
-    assert [r["status"] for r in rows] == ["ok", "ok", "ok"]
-    assert [r["greedy"] == r["gold"] for r in rows] == [True, True, False]
+    assert [r["status"] for r in rows] == ["ok", "ok"]
+    assert [r["greedy"] == r["gold"] for r in rows] == [True, False]
 
 
 def test_check_item_gap_is_not_an_exception(demo):

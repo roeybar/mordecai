@@ -141,12 +141,18 @@ def test_bare_derivation():
 
 
 def test_alt_spellings_and_rebuild(demo, tmp_path):
-    storm = [frames.canonicalize(f).key for f in frames.demo_frames() if f["head"]["lemma"] == "storm"][0]
-    hits = demo.lookup_by_surface("he", "שערה")
-    assert storm in hits and len(hits) == 2
+    be = [frames.canonicalize(f).key for f in frames.demo_frames() if f["head"]["lemma"] == "be"][0]
+    hits = demo.lookup_by_surface("he", "היתה")
+    assert hits == [be]
     again = FrameStore(demo.root)
-    assert again.count() == demo.count() == 23
-    assert again.lookup_by_surface("he", "שערה") == hits
+    assert again.count() == demo.count() == 21
+    assert again.lookup_by_surface("he", "היתה") == hits
+
+
+def test_storm_is_not_a_reading_of_the_hair_spelling(demo):
+    lemma = {frames.canonicalize(f).key: f["head"]["lemma"] for f in frames.demo_frames()}
+    assert [lemma[k] for k in demo.lookup_by_surface("he", "שערה")] == ["hair"]
+    assert [lemma[k] for k in demo.lookup_by_surface("he", "סערה")] == ["storm"]
 
 
 def test_inbox_rejects_bad_doc(tmp_path):
@@ -179,14 +185,27 @@ def test_demo_golden_readings_match():
 
     gold = {(h["bare"], h.get("occ", 1)): nfc(h["reading"]) for h in GOLD["items"][0]["homographs"]}
     by_lemma = {f["head"]["lemma"]: nfc(f["surface"]["he"]["text"]) for f in frames.demo_frames()}
-    assert by_lemma["hair"] == gold[("שערה", 1)]
-    assert by_lemma["storm"] == gold[("שערה", 2)]
-    assert by_lemma["eyebrow"] == gold[("גבה", 1)]
+    assert by_lemma["sarah"] == gold[("שרה", 1)]
+    assert by_lemma["sing"] == gold[("שרה", 2)]
+    reviewed = {h["bare"]: nfc(h["reading"]) for h in GOLD["items"][1]["homographs"]}
+    assert by_lemma["hair"] == reviewed["שערה"] and by_lemma["storm"] == reviewed["סערה"]
+
+
+def test_the_unreviewed_seed_is_not_marked_verified():
+    seed = GOLD["items"][0]
+    readings = {unicodedata.normalize("NFC", h["reading"]) for h in seed["homographs"]}
+    marked = [f["surface"]["he"] for f in frames.demo_frames()
+              if unicodedata.normalize("NFC", f["surface"]["he"]["text"]) in readings]
+    assert len(marked) == 2
+    assert all(s["status"] == "auto" and "verified_by" not in s for s in marked)
+    assert "not reviewed" in seed["note"] and seed["id"] in GOLD["_note"]
+    assert "the seed item " + seed["id"] + " is not reviewed by a speaker" in GOLD["_note"]
+    assert "Gold readings come from a native-speaker reviewer" not in GOLD["_note"]
 
 
 def test_demo_keys():
     keys = frames.demo_keys()
-    assert len(keys) == 23 and keys == frames.demo_keys()
+    assert len(keys) == 21 and keys == frames.demo_keys()
     assert all(re.fullmatch(r"[0-9a-f]{64}", k) for k in keys)
 
 

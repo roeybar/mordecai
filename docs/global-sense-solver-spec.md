@@ -1,15 +1,15 @@
 # Joint sense-solver - design
 
 An earlier version of this design stopped at "the lattice fixes recall and
-greedy choice, not world knowledge". A solver that cannot tell that a storm,
-not a hair, rocks a boat has not solved the problem. This version proposes one mechanism that covers recall, the failure of sequential choice, the need for world knowledge, polysemy and niqqud: the knowledge is encoded once instead of being reasoned out again for every query.
+greedy choice, not world knowledge". A solver that cannot tell that the same letters
+are first the name Sarah and then the verb "sang" has not solved the problem. This version proposes one mechanism that covers recall, the failure of sequential choice, the need for world knowledge, polysemy and niqqud: the knowledge is encoded once instead of being reasoned out again for every query.
 
 ## Disambiguation as type checking
-"A hair cannot rock a boat" is a selectional restriction: the event `rock(theme: boat)` requires an agent that is a *force/motion-cause*; a *hair* is a small physical object; a *storm* is a natural force. The correct reading is the one whose type satisfies the predicate's slot.
+"Singing cannot sing" is a selectional restriction: the event `sing(theme: song)` requires an agent that is a *person or animal*; *Sarah* is a person, while *sang*, the other reading of the same letters, is an event. The correct reading is the one whose type satisfies the predicate's slot.
 
 Disambiguation is therefore typed constraint satisfaction, not LLM reasoning:
-- each candidate reading carries an ontological type (storm: event/force; hair: physical object), taken from the frame `kind` and lexicon features;
-- each predicate carries selectional restrictions on its slots (`rock-a-boat.agent in {force, vehicle-motion-cause}`), held in a stored resource;
+- each candidate reading carries an ontological type (Sarah: entity/person; sang: event), taken from the frame `kind` and lexicon features;
+- each predicate carries selectional restrictions on its slots (`sing.agent in {person, animal}`), held in a stored resource;
 - the coherent assignment is the one in which every predicate's arguments satisfy its slot types. Propagating the constraints eliminates the contradictory readings.
 
 This is the world knowledge, encoded as types and restrictions and applied deterministically. The model is not asked "is this coherent?" for each query; the knowledge is held in the frame store and checked the way a type checker checks a program.
@@ -33,7 +33,7 @@ This follows the same principle as encoding niqqud in a lexicon instead of guess
 
 ## The solver (design; only step 1 and a toy solver are built here)
 1. **Typed candidate lattice**: for each token, all readings from the lexicon, each tagged with its ontological type (frame `kind` and features). Addresses recall.
-2. **Constraint propagation**: for each predicate in the parse, keep only the argument readings whose type satisfies the slot's selectional restriction, and propagate until a fixed point is reached. Contradictory readings (a hair as what rocks the boat) are eliminated, not out-voted. Addresses the failure of sequential choice and the need for world knowledge.
+2. **Constraint propagation**: for each predicate in the parse, keep only the argument readings whose type satisfies the slot's selectional restriction, and propagate until a fixed point is reached. Contradictory readings (the verb sang as the one who sings) are eliminated, not out-voted. Addresses the failure of sequential choice and the need for world knowledge.
 3. **Residual tiebreak**: if more than one assignment survives (the sentence is genuinely ambiguous), an inexpensive prior (frequency or field) or a single LLM call chooses, but only among the assignments that are already type-valid. The choice is bounded and verifiable.
 4. **Realize**: render the chosen reading with its niqqud and its translation. Addresses niqqud.
 

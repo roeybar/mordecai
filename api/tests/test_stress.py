@@ -175,6 +175,17 @@ def test_long_input_is_fast(demo):
     assert time.perf_counter() - t0 < 5 and len(sol.choice) == len(tokens)
 
 
+def test_repeated_seed_keeps_both_readings(demo):
+    for k in (1, 2, 7, 50, 2000):
+        lat = ss.lattice(demo, "he", text.tokenize("he", " ".join([SEED] * k)))
+        sol = ss.solve(lat)
+        assert sol.score == 2 * k
+        picked = [lat[i][c].gloss("en") for i, c in enumerate(sol.choice)]
+        assert picked == ["Sarah", "sang", "song", "happy"] * k
+        g = ss.greedy(lat)
+        assert {lat[i][g[i]].gloss("en") for i in range(len(lat)) if i % 4 < 2} == {"Sarah"}
+
+
 def test_concurrent_challenges(demo):
     cases = [(SEED, "he", "en", SEED_EXPECTED), (MW, "he", "en", MW_EXPECTED),
              (BARK, "en", "he", BARK_EXPECTED)]

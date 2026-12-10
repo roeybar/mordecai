@@ -52,8 +52,8 @@ def test_health_and_lists(client):
     assert [p["name"] for p in client.get("/providers").json()] == [
         "demo", "anthropic", "xai", "gemini", "openai"]
     ex = client.get("/example").json()
-    assert [e["id"] for e in ex] == ["hair-eyebrow-storm-boat", "mw-attention", "llm-bark"]
-    assert ex[0] == {"id": "hair-eyebrow-storm-boat", "text": GOLD["items"][0]["he"],
+    assert [e["id"] for e in ex] == ["sarah-sang-happy-song", "mw-attention", "llm-bark"]
+    assert ex[0] == {"id": "sarah-sang-happy-song", "text": GOLD["items"][0]["he"],
                      "source": "he", "target": "en"}
     assert ex[2] == {"id": "llm-bark", "text": BARK, "source": "en", "target": "he"}
 
@@ -81,11 +81,12 @@ def test_demo_translate(client):
     assert r.status_code == 200
     body = r.json()
     assert list(body)[:4] == ["text", "provider", "notice", "source"]
-    assert body["text"] == SEED_EXPECTED and body["solver"]["score"] == 3
+    assert body["text"] == SEED_EXPECTED and body["solver"]["score"] == 2
     assert body["verify"]["ok"] and body["source_status"] == "VERIFIED"
-    assert body["greedy"][6]["reading"] == "שַׂעֲרָה" and body["readings"][6]["reading"] == "סְעָרָה"
+    assert body["greedy"][1]["reading"] == "\u05e9\u05b8\u05c2\u05e8\u05b8\u05d4"
+    assert body["readings"][1]["reading"] == "\u05e9\u05b8\u05c1\u05e8\u05b8\u05d4"
     assert "Demo provider" in body["notice"]
-    assert body["readings"][6]["choice"] >= 1
+    assert body["readings"][1]["choice"] >= 1
 
 
 def test_readings_carry_the_choice(client):
