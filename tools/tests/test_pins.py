@@ -1,4 +1,4 @@
-"""Pin checks for the Dockerfiles, the npm lockfile and the CI workflow."""
+"""Pin checks for the Dockerfiles, the npm lockfile, nginx and the CI workflow."""
 import json
 import re
 from pathlib import Path
@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCKERFILES = ["api/Dockerfile", "tools/Dockerfile", "e2e/Dockerfile"]
+DOCKERFILES = ["api/Dockerfile", "tools/Dockerfile", "web/Dockerfile", "e2e/Dockerfile"]
 
 
 def read(name):
@@ -38,3 +38,9 @@ def test_playwright_image_package_and_lockfile_match():
 def test_actions_are_pinned_to_a_commit():
     uses = re.findall(r"uses: (\S+)", read(".github/workflows/ci.yml"))
     assert uses and all(re.fullmatch(r"[\w./-]+@[0-9a-f]{40}", u) for u in uses)
+
+
+def test_nginx_states_its_upstream_connection():
+    conf = read("web/nginx.conf")
+    assert conf.count("proxy_pass ") == conf.count("proxy_set_header Connection close;") == 2
+    assert "proxy_http_version 1.0;" in conf
