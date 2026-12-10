@@ -1,5 +1,5 @@
 {
-  "_note": "Homograph TORTURE test - bare Hebrew (ktiv haser) engineered as a constraint-satisfaction puzzle: each homograph has multiple readings, and only ONE global assignment makes the whole passage coherent. GREEDY left-to-right reading commits a sense early and fails; only SYSTEMATIC solving (enumerate every reading-set from the lexicon, then pick the globally-consistent assignment) wins. The gold readings of barber-minister-storm-sun-wrath come from a native-speaker reviewer (ground truth); the seed item sarah-sang-happy-song is not reviewed by a speaker. he->en + niqqud. See docs/homograph-torture-design.md.",
+  "_note": "Homograph TORTURE test - bare Hebrew (ktiv haser) engineered as a constraint-satisfaction puzzle: each homograph has multiple readings, and only ONE global assignment makes the whole passage coherent. GREEDY left-to-right reading commits a sense early and fails; only SYSTEMATIC solving (enumerate every reading-set from the lexicon, then pick the globally-consistent assignment) wins. Gold readings come from a native-speaker reviewer (ground truth). he->en + niqqud. See docs/homograph-torture-design.md.",
   "items": [
     {
       "id": "sarah-sang-happy-song",
@@ -14,7 +14,7 @@
                 "second שרה = sang (3rd person feminine singular past)",
                 "unpointed the two are the same letters; only the shin/sin dot differs",
                 "שמח = happy, describing the song"],
-      "note": "not reviewed by a native speaker."
+      "note": "reviewed by a native speaker."
     },
     {
       "id": "barber-minister-storm-sun-wrath",

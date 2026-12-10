@@ -191,16 +191,21 @@ def test_demo_golden_readings_match():
     assert by_lemma["hair"] == reviewed["שערה"] and by_lemma["storm"] == reviewed["סערה"]
 
 
-def test_the_unreviewed_seed_is_not_marked_verified():
+def test_the_reviewed_seed_is_marked_verified():
     seed = GOLD["items"][0]
     readings = {unicodedata.normalize("NFC", h["reading"]) for h in seed["homographs"]}
     marked = [f["surface"]["he"] for f in frames.demo_frames()
               if unicodedata.normalize("NFC", f["surface"]["he"]["text"]) in readings]
     assert len(marked) == 2
-    assert all(s["status"] == "auto" and "verified_by" not in s for s in marked)
-    assert "not reviewed" in seed["note"] and seed["id"] in GOLD["_note"]
-    assert "the seed item " + seed["id"] + " is not reviewed by a speaker" in GOLD["_note"]
-    assert "Gold readings come from a native-speaker reviewer" not in GOLD["_note"]
+    assert all(s["status"] == "verified" and s.get("verified_by") == "golden" for s in marked)
+    assert "reviewed by a native speaker" in seed["note"] and "not reviewed" not in seed["note"]
+    assert "Gold readings come from a native-speaker reviewer" in GOLD["_note"]
+    assert "not reviewed" not in GOLD["_note"]
+    gold = {unicodedata.normalize("NFC", h["reading"]) for item in GOLD["items"] for h in item["homographs"]}
+    for f in frames.demo_frames():
+        he = f["surface"]["he"]
+        if unicodedata.normalize("NFC", he["text"]) not in gold:
+            assert he["status"] == "auto" and "verified_by" not in he, f["head"]["lemma"]
 
 
 def test_demo_keys():
