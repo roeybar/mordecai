@@ -104,6 +104,33 @@ def test_kept_surface_stays_in_the_index(tmp_path):
         assert s.lookup_by_surface("en", "refused") == []
 
 
+@pytest.mark.parametrize("first,second,want", [
+    ("auto", "reviewed", "reviewed"), ("auto", "locked", "locked"), ("reviewed", "locked", "locked"),
+    ("reviewed", "auto", "reviewed"), ("locked", "reviewed", "locked"), ("locked", "auto", "locked"),
+])
+def test_frame_status_rank(tmp_path, monkeypatch, first, second, want):
+    v = dict(frames.vocab(), frame_status=["auto", "reviewed", "locked"])
+    monkeypatch.setattr(frames, "_vocab", v)
+    st = FrameStore(tmp_path)
+    k = st.put(fr(status=first))
+    st.put(fr(status=second))
+    assert st.get(k)["status"] == want
+    assert FrameStore(tmp_path).get(k)["status"] == want
+
+
+SURFACE_RANK = {"source": 0, "auto": 0, "verified": 1, "locked": 2}
+
+
+@pytest.mark.parametrize("first", SURFACE_RANK)
+@pytest.mark.parametrize("second", SURFACE_RANK)
+def test_surface_status_rank(tmp_path, first, second):
+    st = FrameStore(tmp_path)
+    k = st.put(fr(surface={"en": {"text": "aaa", "status": first}}))
+    st.put(fr(surface={"en": {"text": "bbb", "status": second}}))
+    want = "bbb" if SURFACE_RANK[second] > SURFACE_RANK[first] else "aaa"
+    assert st.get(k)["surface"]["en"]["text"] == want
+
+
 def test_bare_derivation():
     def bare(lang, txt):
         return canonicalize(fr(surface={lang: txt})).doc["surface"][lang]["bare"]

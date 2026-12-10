@@ -236,6 +236,8 @@ def _norm_surfaces(surface: dict) -> dict:
 # the store
 
 _STATUS_RANK = {"source": 0, "auto": 0, "verified": 1, "locked": 2}
+# frame-level status has its own vocabulary (frame_status)
+_FRAME_STATUS_RANK = {"auto": 0, "reviewed": 1, "locked": 2}
 
 DEMO_FRAMES_PATH = Path(__file__).resolve().parent / "demo_data" / "demo_frames.json"
 
@@ -329,7 +331,7 @@ class FrameStore:
         """Canonicalize + persist a frame (and its inline children,
         depth-first). Existing docs merge rather than clobber: surfaces
         fill missing languages; an existing surface is only replaced by
-        a strictly higher-status one; locked frames keep their status.
+        a strictly higher-status one; a frame status is only raised, never lowered.
         Returns the canonical_key."""
         if self.readonly:
             raise FrameError("store is read-only")
@@ -361,7 +363,7 @@ class FrameStore:
                     if d not in merged:
                         merged.append(d)
                 g[lang] = merged
-        if _STATUS_RANK.get(new.get("status"), 0) > _STATUS_RANK.get(out.get("status"), 0):
+        if _FRAME_STATUS_RANK.get(new.get("status"), 0) > _FRAME_STATUS_RANK.get(out.get("status"), 0):
             out["status"] = new["status"]
         return out
 
